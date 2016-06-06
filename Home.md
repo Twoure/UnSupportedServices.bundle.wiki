@@ -34,7 +34,7 @@ Welcome to the UnSupportedServices.bundle wiki!
 | thevideobee   |   |   | X |
 | up2stream     |   |   | X |
 | uploadc       |   |   |   |
-| veehd         |   |   |   |
+| veehd         | X |   |   | X |
 | vid           |   |   | X |
 | videoweed     |   |   |   |
 | vidgg         |   |   |   |
