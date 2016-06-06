@@ -41,7 +41,7 @@ Welcome to the UnSupportedServices.bundle wiki!
 | vidplay       |   |   | X |
 | vidto         |   |   | X |
 | vidtodo       |   |   | X |
-| vidup         | X |   | X |
+| vidup         | X |   | X | X |
 | vidzi         | X |   | X |
 | vodlocker     | X |   | X |
 | vshare        | X |   | X |
