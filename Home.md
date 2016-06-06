@@ -27,10 +27,10 @@ Welcome to the UnSupportedServices.bundle wiki!
 | rapidvideo.ws |   |   | X | X |
 | sharerepo     |   |   |   |
 | sharesix      |   |   |   |
-| stagevu       |   |   |   |
+| stagevu       | X |   |   | X |
 | streamin      | X |   | X |
 | streamplay    |   |   | X |
-| thevideo      |   |   |   | X |
+| thevideo      | X |   |   | X |
 | thevideobee   |   |   | X |
 | up2stream     |   |   | X |
 | uploadc       |   |   |   |
