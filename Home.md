@@ -30,7 +30,7 @@ Welcome to the UnSupportedServices.bundle wiki!
 | stagevu       |   |   |   |
 | streamin      | X |   | X |
 | streamplay    |   |   | X |
-| thevideo      |   |   |   |
+| thevideo      |   |   |   | X |
 | thevideobee   |   |   | X |
 | up2stream     |   |   | X |
 | uploadc       |   |   |   |
