@@ -43,7 +43,7 @@ Welcome to the UnSupportedServices.bundle wiki!
 | vidtodo       |   |   | X |
 | vidup         | X |   | X | X |
 | vidzi         | X |   | X |
-| vodlocker     | X |   | X |
+| vodlocker     | X |   | X | X |
 | vshare        | X |   | X |
 | wholecloud    |   |   |   |
 | zalaa         |   |   |   |
