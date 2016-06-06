@@ -24,7 +24,7 @@ Welcome to the UnSupportedServices.bundle wiki!
 | nowvideo      |   |   |   |
 | powerwatch    |   |   | X |
 | promptfile    | X |   |   |
-| rapidvideo    |   |   | X |
+| rapidvideo.ws |   |   | X | X |
 | sharerepo     |   |   |   |
 | sharesix      |   |   |   |
 | stagevu       |   |   |   |
