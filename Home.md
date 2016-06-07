@@ -22,6 +22,7 @@ Welcome to the UnSupportedServices.bundle wiki!
 | neodrive      |   |   |   |
 | novamov       |   |   |   |
 | nowvideo      |   |   |   |
+| openload.co   |   |   |   |
 | powerwatch    |   |   | X |
 | promptfile    | X |   |   |
 | rapidvideo.ws |   |   | X | X |
