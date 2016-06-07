@@ -5,7 +5,7 @@ Welcome to the UnSupportedServices.bundle wiki!
 
 | Host          | Working | WholeCloud | Packer | Search |
 | ------------- | ------ | ---------- | ------- | ------ |
-| allmyvideos   | X |   | X |
+| allmyvideos   | X |   | X | X |
 | auroravid     |   |   |   |
 | bitvid        |   |   |   |
 | briskfile     | X |   |   |
