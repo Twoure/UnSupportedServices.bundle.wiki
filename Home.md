@@ -14,7 +14,7 @@ Welcome to the UnSupportedServices.bundle wiki!
 | filehoot               |   |   | X |
 | filenuke               |   |   |   |
 | flashx                 |   |   | X |
-| gorillavid.(in|com)    | X |   | X |
+| gorillavid.(in\|com)    | X |   | X |
 | mightyupload  |   |   |   |
 | movdivx       |   |   | X |
 | movpod        | X |   | X |
