@@ -3,18 +3,18 @@ Welcome to the UnSupportedServices.bundle wiki!
 
 #### Current Host list
 
-| Host          | Working | WholeCloud | Packer | Search |
-| ------------- | ------ | ---------- | ------- | ------ |
-| allmyvideos   | X |   | X | X |
-| auroravid     |   |   |   |
-| bitvid        |   |   |   |
-| briskfile     | X |   |   |
-| cloudtime     |   |   |   |
-| cloudzilla    |   |   |   |
-| filehoot      |   |   | X |
-| filenuke      |   |   |   |
-| flashx        |   |   | X |
-| gorillavid    | X |   | X |
+| Host                   | Working | WholeCloud | Packer | Search |
+| ---------------------- | ------ | ---------- | ------- | ------ |
+| allmyvideos.net        | X |   | X | X |
+| auroravid              |   |   |   |
+| bitvid                 |   |   |   |
+| briskfile              | X |   |   |
+| cloudtime              |   |   |   |
+| cloudzilla             |   |   |   |
+| filehoot               |   |   | X |
+| filenuke               |   |   |   |
+| flashx                 |   |   | X |
+| gorillavid.(in|com)    | X |   | X |
 | mightyupload  |   |   |   |
 | movdivx       |   |   | X |
 | movpod        | X |   | X |
@@ -35,14 +35,14 @@ Welcome to the UnSupportedServices.bundle wiki!
 | up2stream     |   |   | X |
 | uploadc       |   |   |   |
 | veehd         | X |   |   | X |
-| vid           |   |   | X |
+| vid.ag        |   |   | X |
 | videoweed     |   |   |   |
 | vidgg         |   |   |   |
 | vidplay       |   |   | X |
 | vidto         |   |   | X |
 | vidtodo       |   |   | X |
 | vidup         | X |   | X | X |
-| vidzi         | X |   | X |
+| vidzi.tv      | X |   | X |
 | vodlocker     | X |   | X | X |
 | vshare        | X |   | X |
 | wholecloud    |   |   |   |
