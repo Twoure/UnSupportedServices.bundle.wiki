@@ -1,53 +1,6 @@
-Welcome to the UnSupportedServices.bundle wiki!
+UnSupported Services
+====================
 
+This is a plugin that creates a new system _Services_ channel in [Plex Media Server](https://plex.tv/) (PMS) to supplement the current official [Services.bundle](https://github.com/plexinc-plugins/Services.bundle).  The intent of this channel is to keep a centralized list of host available to multiple channels just as the current Services bundle does, with the key difference that this channel updates/installs separately from the main Services bundle and will be avaialbe outside of PMS releases.
 
-#### Current Host list
-
-| Host                   | Working | WholeCloud | Packer | Search |
-| ---------------------- | ------ | ---------- | ------- | ------ |
-| allmyvideos.net        | X |   | X | X |
-| auroravid              |   |   |   |
-| bitvid                 |   |   |   |
-| briskfile              | X |   |   |
-| cloudtime              |   |   |   |
-| cloudzilla             |   |   |   |
-| filehoot               |   |   | X |
-| filenuke               |   |   |   |
-| flashx                 |   |   | X |
-| gorillavid.(in\|com)    | X |   | X |
-| mightyupload  |   |   |   |
-| movdivx       |   |   | X |
-| movpod        | X |   | X |
-| movshare      |   | X |   |
-| neodrive      |   |   |   |
-| novamov       |   |   |   |
-| nowvideo      |   |   |   |
-| openload.co   |   |   |   |
-| powerwatch    |   |   | X |
-| promptfile    | X |   |   |
-| rapidvideo.ws |   |   | X | X |
-| sharerepo     |   |   |   |
-| sharesix      |   |   |   |
-| stagevu       | X |   |   | X |
-| streamin      | X |   | X |
-| streamplay    |   |   | X |
-| thevideo      | X |   |   | X |
-| thevideobee   |   |   | X |
-| up2stream     |   |   | X |
-| uploadc       |   |   |   |
-| veehd         | X |   |   | X |
-| vid.ag        |   |   | X |
-| videoweed     |   |   |   |
-| vidgg         |   |   |   |
-| vidplay       |   |   | X |
-| vidto         |   |   | X |
-| vidtodo       |   |   | X |
-| vidup         | X |   | X | X |
-| vidzi.tv      | X |   | X |
-| vodlocker     | X |   | X | X |
-| vshare        | X |   | X |
-| wholecloud    |   |   |   |
-| zalaa         |   |   |   |
-| zstream       |   |   | X |
-
-Still in the process of filling out list
+I plan to make a few channels that will require this UnSupported Services channel.  Since PMS service code is delegated via alphanumeric listing, this will solve the issue created when making channels that require the same video host.
