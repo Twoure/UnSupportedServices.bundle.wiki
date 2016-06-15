@@ -3,11 +3,12 @@
 | Host                   | Working | WholeCloud | Packer | Search | Notes |
 | ---------------------- | ------ | ---------- | ------- | ------ | ----- |
 | allmyvideos.net        | X |   | X | X |
-| auroravid.to              |   |   |   |
+| auroravid.to           |   |   |   |
 | bitvid                 |   |   |   |
-| briskfile.com              | X |   |   |
-| cloudtime.to              | X | X |   |
+| briskfile.com          | X |   |   |
+| cloudtime.to           | X | X |   |
 | cloudzilla             |   |   |   |
+| daclips.(in\|com)      | X |   | X | X | Need to add search |
 | filehoot               |   |   | X |
 | filenuke.com               | X |   |   |
 | flashx                 |   |   | X |
@@ -44,6 +45,7 @@
 | vodlocker.com     | X |   | X | X |
 | vshare.eu        | X |   | X |
 | wholecloud    |   |   |   |
+| xvidstage.com | X |   |   | X |
 | zalaa         |   |   |   |
 | zstream       |   |   | X |
 
