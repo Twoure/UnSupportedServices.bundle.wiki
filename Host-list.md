@@ -1,6 +1,14 @@
 #### Host list
 
-| Host                       | Working | WholeCloud | Packer | Search | Notes |
+---
+##### Key:
+- ✔ - Working
+- † - WholeCloud code
+- ‡ - js-packer code
+- **S** - page supports search function
+
+---
+| Host                       | ✔ | † | ‡ | S | Notes |
 | -------------------------- | ------ | ---------- | ------- | ------ | ----- |
 | allmyvideos.net            | X |   | X | X |
 | auroravid.to               | X | X |   |
