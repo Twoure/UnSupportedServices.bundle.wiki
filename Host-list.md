@@ -3,42 +3,43 @@
 | Host                       | Working | WholeCloud | Packer | Search | Notes |
 | -------------------------- | ------ | ---------- | ------- | ------ | ----- |
 | allmyvideos.net            | X |   | X | X |
-| auroravid.to               |   |   |   |
-| bitvid                     |   |   |   |
-| briskfile.com              | X |   |   |   |They don't like Kodi, so may break later |
+| auroravid.to               | X | X |   |
+| bitvid.sx                  | X | X |   |
+| briskfile.com              | X |   |   |   | They don't like Kodi, so may break later |
 | cloudtime.to               | X | X |   |
-| cloudzilla                 |   |   |   |
+| cloudzilla.to              | X |   | X |   | takes long time to connect/transcode |
 | daclips.(in\|com)          | X |   | X | X | Need to add search |
-| filehoot.com               |   |   | X |
+| filehoot.com               | X |   | X |
 | filenuke.com               | X |   |   |
-| flashx                     |   |   | X |
+| flashx.tv                  | X |   | X |   | has a 5 sec `POST` wait time |
 | gorillavid.(in\|com)       | X |   | X |
 | mightyupload               |   |   |   |
 | movdivx.com                | X |   | X |
 | movpod.(net\|in)           | X |   | X |
 | movshare.net               | X | X |   |
-| neodrive                   |   |   |   |
+| mp4upload.com              | X |   |   |
+| neodrive.co                | X |   | X |   | takes long time to connect/transcode |
 | novamov.com                | X | X |   |
 | nowvideo.(sx\|eu\|li)      | X | X |   |
 | openload.co                |   |   |   |   | [Hot Link Issue](https://github.com/rg3/youtube-dl/issues/9706) |
-| powerwatch.pw              |   |   | X |
-| promptfile.com             | X |   |   |   |They don't like Kodi, so may break later |
+| powerwatch.pw              | X |   | X |
+| promptfile.com             | X |   |   |   | They don't like Kodi, so may break later |
 | rapidvideo.ws              | X |   | X | X | Search Disabled: due to _adult_ content |
 | sharerepo.com              | X |   |   |
-| sharesix                   |   |   |   |
+| sharesix.com               | X |   |   |   | Many offline videos. Very hit-or-miss |
 | stagevu.com                | X |   |   | X |
 | streamin.to                | X |   | X |
-| streamplay.to              |   |   | X |
+| streamplay.to              | X |   | X |
 | thevideo.me                | X |   |   | X |
-| thevideobee.to             |   |   | X |
-| up2stream                  |   |   | X |
+| thevideobee.to             |   |   | X |   | Host Disabled: due to `<urlopen error [Errno 1] _ssl.c:504: error:14077438:SSL routines:SSL23_GET_SERVER_HELLO:tlsv1 alert internal error>` 
+| up2stream                  | X |   | X |
 | uploadc                    |   |   |   |
 | veehd.com                  | X |   |   | X | Host flash and divx, flash plays ok, divx no. Server under maintenance |
 | vid.ag                     |   |   | X |   | Host Disabled: due to _"Server Maintenance"_ |
-| videonest.net              |   |   | X |
+| videonest.net              | X |   | X |
 | videoweed.es               | X | X |   |   | Search Disabled: due to _adult_ content |
 | vidgg                      |   |   |   |
-| vidplay.me                 |   |   | X |
+| vidplay.me                 | X |   | X |
 | vidto.me                   | X |   | X |
 | vidtodo.com                | X |   | X |
 | (beta.)vidup.me            | X |   | X | X | Search Disabled: due to _adult_ content |
@@ -47,8 +48,8 @@
 | vshare.eu                  | X |   | X |
 | wholecloud                 |   |   |   |
 | xvidstage.com              | X |   |   | X |
-| zalaa                      |   |   |   |
-| zstream.to                 |   |   | X |
+| zalaa                      |   |   |   |   | Host Disabled: able to get video url, but Plex will not play them |
+| zstream.to                 | X |   | X |   | host is quick to remove videos |
 
 #### Host Count
 | Total Host                 | Total Working |
@@ -61,3 +62,4 @@ Still in the process of filling out list
 Equivalent domains:
 
 - novamov.com = auroravid.to
+- neodrive.co = cloudzilla.to
