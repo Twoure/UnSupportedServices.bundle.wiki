@@ -40,7 +40,7 @@
 | vidplay                    |   |   | X |
 | vidto.me                   | X |   | X |
 | vidtodo.com                | X |   | X |
-| vidup                      | X |   | X | X | Search Disabled: due to _adult_ content |
+| (beta.)vidup.me            | X |   | X | X | Search Disabled: due to _adult_ content |
 | vidzi.tv                   | X |   | X |
 | vodlocker.com              | X |   | X | X | Enabled: but has small amount of _adult_ content, so may disable |
 | vshare.eu                  | X |   | X |
