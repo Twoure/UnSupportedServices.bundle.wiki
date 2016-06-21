@@ -12,13 +12,14 @@
 | -------------------------- | ------ | ---------- | ------- | ------ | ----- |
 | allmyvideos.net            | X |   | X | X |
 | auroravid.to               | X | X |   |
+| bestream.tv                | X |   |   |
 | bitvid.sx                  | X | X |   |
 | briskfile.com              | X |   |   |   | They don't like Kodi, so may break later |
 | cloudtime.to               | X | X |   |
 | cloudzilla.to              | X |   | X |   | takes long time to connect/transcode |
 | daclips.(in\|com)          | X |   | X | X | Need to add search |
 | filehoot.com               | X |   | X |
-| filenuke.com               | X |   |   |
+| filenuke.com               |   |   |   |   | _06/21/16_ HTTP 502 error |
 | flashx.tv                  | X |   | X |   | has a 5 sec `POST` wait time |
 | gorillavid.(in\|com)       | X |   | X |
 | mightyupload               |   |   |   |
@@ -52,6 +53,7 @@
 | vidto.me                   | X |   | X |
 | vidtodo.com                | X |   | X |
 | (beta.)vidup.me            | X |   | X | X | Search Disabled: due to _adult_ content |
+| vidwatch.me                | X |   |   | X | Need to add search |
 | vidzi.tv                   | X |   | X |
 | vodlocker.com              | X |   | X | X | Enabled: but has small amount of _adult_ content, so may disable |
 | vshare.eu                  | X |   | X |
