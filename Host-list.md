@@ -28,9 +28,9 @@
 | sharesix                   |   |   |   |
 | stagevu.com                | X |   |   | X |
 | streamin.to                | X |   | X |
-| streamplay                 |   |   | X |
+| streamplay.to              |   |   | X |
 | thevideo.me                | X |   |   | X |
-| thevideobee                |   |   | X |
+| thevideobee.to             |   |   | X |
 | up2stream                  |   |   | X |
 | uploadc                    |   |   |   |
 | veehd.com                  | X |   |   | X | Host flash and divx, flash plays ok, divx no. Server under maintenance |
@@ -38,7 +38,7 @@
 | videonest.net              |   |   | X |
 | videoweed.es               | X | X |   |   | Search Disabled: due to _adult_ content |
 | vidgg                      |   |   |   |
-| vidplay                    |   |   | X |
+| vidplay.me                 |   |   | X |
 | vidto.me                   | X |   | X |
 | vidtodo.com                | X |   | X |
 | (beta.)vidup.me            | X |   | X | X | Search Disabled: due to _adult_ content |
@@ -48,7 +48,7 @@
 | wholecloud                 |   |   |   |
 | xvidstage.com              | X |   |   | X |
 | zalaa                      |   |   |   |
-| zstream                    |   |   | X |
+| zstream.to                 |   |   | X |
 
 #### Host Count
 | Total Host                 | Total Working |
