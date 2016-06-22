@@ -22,7 +22,7 @@
 | filenuke.com               |   |   |   |   | _06/21/16_ HTTP 502 error |
 | flashx.tv                  | X |   | X |   | has a 5 sec `POST` wait time |
 | gorillavid.(in\|com)       | X |   | X |
-| mightyupload               |   |   |   |
+| mightyupload.net           |   |   |   |
 | movdivx.com                | X |   | X |
 | movpod.(net\|in)           | X |   | X |
 | movshare.net               | X | X |   |
