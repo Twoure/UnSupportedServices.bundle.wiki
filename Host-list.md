@@ -35,7 +35,7 @@
 | promptfile.com             | X |   |   |   | They don't like Kodi, so may break later |
 | rapidvideo.ws              | X |   | X | X | Search Disabled: due to _adult_ content |
 | sharerepo.com              | X |   |   |
-| sharesix.com               | X |   |   |   | Many offline videos. Very hit-or-miss |
+| sharesix.com               | X |   |   |   | Many offline videos. Very _hit-or-miss_ |
 | stagevu.com                | X |   |   | X |
 | streamin.to                | X |   | X |
 | streamplay.to              | X |   | X |
@@ -66,7 +66,7 @@
 #### Host Count
 | Total Host                 | Total Working |
 | -------------------------- | ------------- |
-| 51                         | 45            |
+| 52                         | 47            |
 
 Still in the process of filling out list
 
