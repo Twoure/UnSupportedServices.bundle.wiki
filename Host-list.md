@@ -57,7 +57,7 @@
 | vidzi.tv                   | X |   | X |
 | vodlocker.com              | X |   | X | X | Enabled: but has small amount of _adult_ content, so may disable |
 | vshare.eu                  | X |   | X |
-| wholecloud                 |   | X |   |
+| wholecloud.net             | X | X |   |
 | xvidstage.com              | X |   |   | X |
 | zalaa.com                  |   |   |   |   | Host Disabled: able to get video url, but Plex will not play them |
 | zstream.to                 | X |   | X |   | host is quick to remove videos |
@@ -65,7 +65,7 @@
 #### Host Count
 | Total Host                 | Total Working |
 | -------------------------- | ------------- |
-| 46                         | 26            |
+| 51                         | 45            |
 
 Still in the process of filling out list
 
@@ -74,3 +74,5 @@ Equivalent domains:
 
 - novamov.com = auroravid.to
 - neodrive.co = cloudzilla.to
+- movshare.net = wholecloud.net
+- videoweed.es = bitvid.sx
