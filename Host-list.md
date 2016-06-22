@@ -50,6 +50,7 @@
 | videoweed.es               | X | X |   |   | Search **Disabled**: due to _adult_ content |
 | vidgg.to                   | X | X |   |
 | vidplay.me                 | X |   | X |
+| vidspot.net                | X |   |   | X | Need to setup search still |
 | vidto.me                   | X |   | X |
 | vidtodo.com                | X |   | X |
 | (beta.)vidup.me            | X |   | X | X | Search **Disabled**: due to _adult_ content |
