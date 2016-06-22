@@ -22,7 +22,7 @@
 | filenuke.com               |   |   |   |   | _06/21/16_ HTTP 502 error |
 | flashx.tv                  | X |   | X |   | has a 5 sec `POST` wait time |
 | gorillavid.(in\|com)       | X |   | X |
-| mightyupload.net           |   |   |   |
+| mightyupload.com           |   |   |   |   | Host **Disabled**: Video Host Server Offline |
 | movdivx.com                | X |   | X |
 | movpod.(net\|in)           | X |   | X |
 | movshare.net               | X | X |   |
@@ -40,26 +40,26 @@
 | streamin.to                | X |   | X |
 | streamplay.to              | X |   | X |
 | thevideo.me                | X |   |   | X |
-| thevideobee.to             |   |   | X |   | Host Disabled: due to `<urlopen error [Errno 1] _ssl.c:504: error:14077438:SSL routines:SSL23_GET_SERVER_HELLO:tlsv1 alert internal error>` 
+| thevideobee.to             |   |   | X |   | Host **Disabled**: due to `<urlopen error [Errno 1] _ssl.c:504: error:14077438:SSL routines:SSL23_GET_SERVER_HELLO:tlsv1 alert internal error>` 
 | up2stream.com              | X |   | X |
-| uploadc.(ch\|com)          |   |   |   |   | Host Disabled: able to get video url, but Plex will not play them |
+| uploadc.(ch\|com)          |   |   |   |   | Host **Disabled**: able to get video url, but Plex will not play them |
 | uploadx.org                | X |   |   |
 | veehd.com                  | X |   |   | X | Host flash and divx, flash plays ok, divx no. Server under maintenance |
-| vid.ag                     |   |   | X |   | Host Disabled: due to _"Server Maintenance"_ |
+| vid.ag                     |   |   | X |   | Host **Disabled**: due to _"Server Maintenance"_ |
 | videonest.net              | X |   | X |
-| videoweed.es               | X | X |   |   | Search Disabled: due to _adult_ content |
+| videoweed.es               | X | X |   |   | Search **Disabled**: due to _adult_ content |
 | vidgg.to                   | X | X |   |
 | vidplay.me                 | X |   | X |
 | vidto.me                   | X |   | X |
 | vidtodo.com                | X |   | X |
-| (beta.)vidup.me            | X |   | X | X | Search Disabled: due to _adult_ content |
+| (beta.)vidup.me            | X |   | X | X | Search **Disabled**: due to _adult_ content |
 | vidwatch.me                | X |   |   | X | Need to add search |
 | vidzi.tv                   | X |   | X |
 | vodlocker.com              | X |   | X | X | Enabled: but has small amount of _adult_ content, so may disable |
-| vshare.eu                  | X |   | X |
+| vshare.eu                  | X |   | X |   | Video host returns HTTP 404 error |
 | wholecloud.net             | X | X |   |
 | xvidstage.com              | X |   |   | X |
-| zalaa.com                  |   |   |   |   | Host Disabled: able to get video url, but Plex will not play them |
+| zalaa.com                  |   |   |   |   | Host **Disabled**: able to get video url, but Plex will not play them |
 | zstream.to                 | X |   | X |   | host is quick to remove videos |
 
 #### Host Count
