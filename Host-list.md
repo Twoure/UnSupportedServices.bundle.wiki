@@ -56,7 +56,7 @@
 | vidwatch.me                | X |   |   | X | Need to add search |
 | vidzi.tv                   | X |   | X |
 | vodlocker.com              | X |   | X | X | Enabled: but has small amount of _adult_ content, so may disable |
-| vshare.eu                  | X |   | X |   | Video host returns HTTP 404 error |
+| vshare.eu                  | X |   | X |   | Site no longer needs jspacker code... for now |
 | wholecloud.net             | X | X |   |
 | xvidstage.com              | X |   |   | X |
 | zalaa.com                  |   |   |   |   | Host **Disabled**: able to get video url, but Plex will not play them |
