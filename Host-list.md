@@ -39,6 +39,7 @@
 | sharerepo.com              | X |   |   |
 | sharesix.com               | X |   |   |   |   | Many offline videos. Very _hit-or-miss_ |
 | stagevu.com                | X |   |   | X |
+| stream.moe                 | X |   |   |   |   |
 | streamin.to                | X |   | X |
 | streamplay.to              | X |   | X |
 | thevideo.me                | X |   |   | X |
@@ -68,7 +69,7 @@
 #### Host Count
 | Total Host                 | Total Working |
 | -------------------------- | ------------- |
-| 53                         | 47            |
+| 54                         | 48            |
 
 List updated when issue occurs with host, issue resolved, or new host added.
 
