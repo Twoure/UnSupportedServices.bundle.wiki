@@ -44,6 +44,7 @@
 | streamplay.to              | X |   | X |
 | thevideo.me                | X |   |   | X |
 | thevideobee.to             |   |   | X |   |   | Host **Disabled**: due to `<urlopen error [Errno 1] _ssl.c:504: error:14077438:SSL routines:SSL23_GET_SERVER_HELLO:tlsv1 alert internal error>` 
+| tusfiles.net               | X |   | X |   |   |
 | up2stream.com              | X |   | X |
 | uploadc.(ch\|com)          |   |   |   |   |   | Host **Disabled**: able to get video url, but Plex will not play them |
 | uploadx.org                | X |   |   |
@@ -69,7 +70,7 @@
 #### Host Count
 | Total Host                 | Total Working |
 | -------------------------- | ------------- |
-| 54                         | 48            |
+| 55                         | 49            |
 
 List updated when issue occurs with host, issue resolved, or new host added.
 
