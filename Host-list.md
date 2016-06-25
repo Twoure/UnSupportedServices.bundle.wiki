@@ -51,7 +51,7 @@
 | vid.ag                     |   |   | X |   |   | Host **Disabled**: due to _"Server Maintenance"_ |
 | videonest.net              | X |   | X |
 | videoweed.es               | X | X |   |   |   | Search **Disabled**: due to _adult_ content |
-| vidgg.to                   | X | X |   |
+| (vidgg.to\|vid.gg)         | X | X |   |
 | vidplay.me                 | X |   | X |   |   |
 | vidspot.net                | X |   |   | X | X | Need to setup search still |
 | vidto.me                   | X |   | X |
