@@ -70,7 +70,7 @@
 #### Host Count
 | Total Host                 | Total Working |
 | -------------------------- | ------------- |
-| 55                         | 49            |
+| 55                         | 48            |
 
 List updated when issue occurs with host, issue resolved, or new host added.
 
