@@ -17,7 +17,7 @@
 | bitvid.sx                  | X | X |   |
 | briskfile.com              | X |   |   |   |   | They don't like Kodi, so may break later |
 | cloudtime.to               | X | X |   |
-| cloudzilla.to              | X |   | X |   |   | takes long time to connect/transcode |
+| cloudzilla.to              | X |   | X |   |   |  |
 | daclips.(in\|com)          | X |   | X | X | X | Need to add search |
 | filehoot.com               | X |   | X |
 | filenuke.com               |   |   |   |   |   | _06/21/16_ HTTP 502 error |
@@ -28,8 +28,8 @@
 | movpod.(net\|in)           | X |   | X |
 | movshare.net               | X | X |   |
 | mp4upload.com              | X |   |   |   | X |
-| neodrive.co                | X |   | X |   |   | takes long time to connect/transcode |
-| nosvideo.com               |   |   |   |   |   | Host **Disabled**: not stream but dl-link, Plex cannot play, very slow host|
+| neodrive.co                | X |   | X |   |   |  |
+| nosvideo.com               |   |   |   |   |   | Host **Disabled**: not stream but dl-link, Plex cannot play, very slow host, host under site maintenance |
 | novamov.com                | X | X |   |
 | nowvideo.(sx\|eu\|li)      | X | X |   |
 | openload.co                | X |   |   |   |   | [Hot Link Issue](https://github.com/rg3/youtube-dl/issues/9706) |
