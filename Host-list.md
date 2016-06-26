@@ -36,7 +36,7 @@
 | powerwatch.pw              | X |   | X |
 | promptfile.com             | X |   |   |   |   | They don't like Kodi, so may break later |
 | rapidvideo.ws              | X |   | X | X |   | Search Disabled: due to _adult_ content |
-| sharerepo.com              | X |   |   |
+| sharerepo.com              |   |   |   |   |   | Host **Disabled**: due to host server offline for most videos |
 | sharesix.com               | X |   |   |   |   | Many offline videos. Very _hit-or-miss_ |
 | stagevu.com                | X |   |   | X |
 | stream.moe                 | X |   |   |   |   |
