@@ -23,6 +23,7 @@
 | filenuke.com               |   |   |   |   |   | _06/21/16_ HTTP 502 error |
 | flashx.tv                  | X |   | X |   |   | has a 5 sec `POST` wait time |
 | gorillavid.(in\|com)       | X |   | X |   | X |
+| happystreams.net           | X |   | X | X | X | NOT creating search function due to _adult_ content |
 | mightyupload.com           |   |   |   |   |   | Host **Disabled**: Video Host Server Offline |
 | movdivx.com                | X |   | X |
 | movpod.(net\|in)           | X |   | X |
@@ -70,7 +71,7 @@
 #### Host Count
 | Total Host                 | Total Working |
 | -------------------------- | ------------- |
-| 55                         | 48            |
+| 56                         | 48            |
 
 List updated when issue occurs with host, issue resolved, or new host added.
 
