@@ -17,6 +17,7 @@
 | bitvid.sx                  | X | X |   |
 | briskfile.com              | X |   |   |   |   | They don't like Kodi, so may break later |
 | cloudtime.to               | X | X |   |
+| cloudy.ec                  | X | X |   | X |   | May add search later |
 | cloudzilla.to              | X |   | X |   |   |  |
 | daclips.(in\|com)          | X |   | X | X | X | Need to add search |
 | filehoot.com               | X |   | X |
@@ -52,6 +53,7 @@
 | veehd.com                  | X |   |   | X |   | Host flash and divx, flash plays ok, divx no. Server under maintenance |
 | vid.ag                     |   |   | X |   |   | Host **Disabled**: due to _"Server Maintenance"_ |
 | videonest.net              | X |   | X |
+| videoraj.to                | X | X |   | X |   | May add search later |
 | videoweed.es               | X | X |   |   |   | Search **Disabled**: due to _adult_ content |
 | (vidgg.to\|vid.gg)         | X | X |   |
 | vidplay.me                 | X |   | X |   |   |
@@ -71,7 +73,7 @@
 #### Host Count
 | Total Host                 | Total Working |
 | -------------------------- | ------------- |
-| 56                         | 48            |
+| 58                         | 50            |
 
 List updated when issue occurs with host, issue resolved, or new host added.
 
