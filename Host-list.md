@@ -69,6 +69,7 @@
 | vidzi.tv                   | X |   | X |
 | vodlocker.com              | X |   | X | X | X | Enabled: but has small amount of _adult_ content, so may disable |
 | vshare.eu                  | X |   | X |   |   | Site no longer needs jspacker code... for now |
+| watchonline.to             | X |   |   |   | X* | Host *m3u8 (DS) and mp4 (not DS), currently channel gets m3u8, chromecast may have issues, so look into mp4 support later |
 | wholecloud.net             | X | X |   |
 | xvidstage.com              | X |   |   | X |
 | yourvideohost.com          | X |   | X |   |   |
@@ -78,7 +79,7 @@
 #### Host Count
 | Total Host                 | Total Working |
 | -------------------------- | ------------- |
-| 63                         | 55            |
+| 64                         | 56            |
 
 List updated when issue occurs with host, issue resolved, or new host added.
 
