@@ -23,8 +23,11 @@
 | filehoot.com               | X |   | X |
 | filenuke.com               |   |   |   |   |   | _06/21/16_ HTTP 502 error |
 | flashx.tv                  | X |   | X |   |   | has a 5 sec `POST` wait time |
+| goodvideohost.com          | X |   | X |   |   |
 | gorillavid.(in\|com)       | X |   | X |   | X |
 | happystreams.net           | X |   | X | X | X | NOT creating search function due to _adult_ content |
+| idowatch.net               | X |   |   |   |   |
+| letwatch.(us\|to)          | X |   |   |   |   |
 | mightyupload.com           |   |   |   |   |   | Host **Disabled**: Video Host Server Offline |
 | movdivx.com                | X |   | X |
 | movpod.(net\|in)           | X |   | X |
@@ -52,6 +55,7 @@
 | uploadx.org                | X |   |   |
 | veehd.com                  | X |   |   | X |   | Host flash and divx, flash plays ok, divx no. Server under maintenance |
 | vid.ag                     |   |   | X |   |   | Host **Disabled**: due to _"Server Maintenance"_ |
+| videomega.tv               | X |   | X | X |   | Search **Disabled**: due to _adult_ content |
 | videonest.net              | X |   | X |
 | videoraj.to                | X | X |   | X |   | May add search later |
 | videoweed.es               | X | X |   |   |   | Search **Disabled**: due to _adult_ content |
@@ -67,13 +71,14 @@
 | vshare.eu                  | X |   | X |   |   | Site no longer needs jspacker code... for now |
 | wholecloud.net             | X | X |   |
 | xvidstage.com              | X |   |   | X |
+| yourvideohost.com          | X |   | X |   |   |
 | zalaa.com                  |   |   |   |   |   | Host **Disabled**: able to get video url, but Plex will not play them |
 | zstream.to                 | X |   | X |   |   | host is quick to remove videos |
 
 #### Host Count
 | Total Host                 | Total Working |
 | -------------------------- | ------------- |
-| 58                         | 50            |
+| 63                         | 55            |
 
 List updated when issue occurs with host, issue resolved, or new host added.
 
