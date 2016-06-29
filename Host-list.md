@@ -34,7 +34,7 @@
 | movshare.net               | X | X |   |
 | mp4upload.com              | X |   |   |   | X |
 | neodrive.co                | X |   | X |   |   |  |
-| nosvideo.com               |   |   |   |   |   | Host **Disabled**: not stream but dl-link, Plex cannot play, very slow host, host under site maintenance |
+| nosvideo.com               | X |   |   |   |   | host finished site maintenance, able to parse for now, may change... will see |
 | novamov.com                | X | X |   |
 | nowvideo.(sx\|eu\|li)      | X | X |   |
 | openload.co                | X |   |   |   |   | [Hot Link Issue](https://github.com/rg3/youtube-dl/issues/9706) |
@@ -79,7 +79,7 @@
 #### Host Count
 | Total Host                 | Total Working |
 | -------------------------- | ------------- |
-| 64                         | 56            |
+| 64                         | 57            |
 
 List updated when issue occurs with host, issue resolved, or new host added.
 
