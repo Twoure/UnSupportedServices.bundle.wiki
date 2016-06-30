@@ -61,6 +61,7 @@
 | uploadx.org                | X |   |   |   |   |
 | veehd.com                  | X |   |   | X |   | Host flash and divx, flash plays ok, divx no. Server under maintenance |
 | vid.ag                     |   |   | X |   |   | Host **Disabled**: due to _"Server Maintenance"_ |
+| vidbull.com                | X |   | X |   |   |
 | videomega.tv               | X |   | X | X |   | Search **Disabled**: due to _adult_ content |
 | videonest.net              | X |   | X |   |   |
 | videoraj.to                | X | X |   | X |   | May add search later |
@@ -86,7 +87,7 @@
 #### Host Count
 | Total Host                 | Total Working |
 | -------------------------- | ------------- |
-| 71                         | 64            |
+| 72                         | 65            |
 
 List updated when issue occurs with host, issue resolved, or new host added.
 
