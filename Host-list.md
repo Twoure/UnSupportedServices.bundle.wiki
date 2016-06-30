@@ -11,6 +11,7 @@
 ---
 | Host                       | ✔ | † | ‡ | S | DS | Notes |
 | -------------------------- | ------ | ----- | ----- | ------ | ----- | ----- |
+| ajihezo.info               | X |   |   |   | X |
 | allmyvideos.net            | X |   | X | X | X |
 | auroravid.to               | X | X |   |
 | bestream.tv                | X |   |   |
@@ -20,6 +21,7 @@
 | cloudy.ec                  | X | X |   | X |   | May add search later |
 | cloudzilla.to              | X |   | X |   |   |  |
 | daclips.(in\|com)          | X |   | X | X | X | Need to add search |
+| exashare.com               | X |   |   |   | X |
 | filehoot.com               | X |   | X |
 | filenuke.com               |   |   |   |   |   | _06/21/16_ HTTP 502 error |
 | flashx.tv                  | X |   | X |   |   | has a 5 sec `POST` wait time |
@@ -79,7 +81,7 @@
 #### Host Count
 | Total Host                 | Total Working |
 | -------------------------- | ------------- |
-| 64                         | 57            |
+| 66                         | 59            |
 
 List updated when issue occurs with host, issue resolved, or new host added.
 
