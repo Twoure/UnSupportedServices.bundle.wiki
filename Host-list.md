@@ -92,3 +92,4 @@ Equivalent domains:
 - neodrive.co = cloudzilla.to
 - movshare.net = wholecloud.net
 - videoweed.es = bitvid.sx
+- ajihezo.info = exashare.com
