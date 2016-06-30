@@ -40,7 +40,7 @@
 | novamov.com                | X | X |   |
 | nowvideo.(sx\|eu\|li)      | X | X |   |
 | openload.co                | X |   |   |   |   | [Hot Link Issue](https://github.com/rg3/youtube-dl/issues/9706) |
-| picstream.tv               | X |   |   |   |   |
+| picstream.tv               | X |   |   |   | X | host webm files |
 | powerwatch.pw              | X |   | X |   |   |
 | promptfile.com             | X |   |   |   |   | They don't like Kodi, so may break later |
 | rapidvideo.ws              | X |   | X | X |   | Search Disabled: due to _adult_ content |
