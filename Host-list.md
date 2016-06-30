@@ -26,6 +26,7 @@
 | filehoot.com               | X |   | X |   |   |
 | filenuke.com               |   |   |   |   |   | _06/21/16_ HTTP 502 error |
 | flashx.tv                  | X |   | X |   |   | has a 5 sec `POST` wait time |
+| filestream.in              | X |   | X | X |   | Search Disabled: due to _adult_ content |
 | goodvideohost.com          | X |   | X |   |   |
 | gorillavid.(in\|com)       | X |   | X |   | X |
 | happystreams.net           | X |   | X | X | X | NOT creating search function due to _adult_ content |
@@ -75,6 +76,7 @@
 | vodlocker.com              | X |   | X | X | X | Enabled: but has small amount of _adult_ content, so may disable |
 | vshare.eu                  | X |   | X |   |   | Site no longer needs jspacker code... for now |
 | watchonline.to             | X |   |   |   | X* | Host *m3u8 (DS) and mp4 (not DS), currently channel gets m3u8, chromecast may have issues, so look into mp4 support later |
+| watchvideo.us              | X |   |   | X | X* | Host *m3u8 (DS) and mp4 (not DS). Search **Disabled**: due to _adult_ content |
 | wholecloud.net             | X | X |   |   |   |
 | xvidstage.com              | X |   |   | X |   |
 | yourvideohost.com          | X |   | X |   |   |
@@ -84,7 +86,7 @@
 #### Host Count
 | Total Host                 | Total Working |
 | -------------------------- | ------------- |
-| 69                         | 62            |
+| 71                         | 64            |
 
 List updated when issue occurs with host, issue resolved, or new host added.
 
@@ -96,3 +98,4 @@ Equivalent domains:
 - movshare.net = wholecloud.net
 - videoweed.es = bitvid.sx
 - ajihezo.info = exashare.com
+- filestream.in = rapidvideo.ws
