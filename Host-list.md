@@ -13,16 +13,17 @@
 | -------------------------- | ------ | ----- | ----- | ------ | ----- | ----- |
 | ajihezo.info               | X |   |   |   | X |
 | allmyvideos.net            | X |   | X | X | X |
-| auroravid.to               | X | X |   |
-| bestream.tv                | X |   |   |
-| bitvid.sx                  | X | X |   |
+| allvid.ch                  | X |   | X |   | X |
+| auroravid.to               | X | X |   |   |   |
+| bestream.tv                | X |   |   |   |   |
+| bitvid.sx                  | X | X |   |   |   |
 | briskfile.com              | X |   |   |   |   | They don't like Kodi, so may break later |
-| cloudtime.to               | X | X |   |
+| cloudtime.to               | X | X |   |   |   |
 | cloudy.ec                  | X | X |   | X |   | May add search later |
 | cloudzilla.to              | X |   | X |   |   |  |
 | daclips.(in\|com)          | X |   | X | X | X | Need to add search |
 | exashare.com               | X |   |   |   | X |
-| filehoot.com               | X |   | X |
+| filehoot.com               | X |   | X |   |   |
 | filenuke.com               |   |   |   |   |   | _06/21/16_ HTTP 502 error |
 | flashx.tv                  | X |   | X |   |   | has a 5 sec `POST` wait time |
 | goodvideohost.com          | X |   | X |   |   |
@@ -31,14 +32,14 @@
 | idowatch.net               | X |   |   |   |   |
 | letwatch.(us\|to)          | X |   |   |   |   |
 | mightyupload.com           |   |   |   |   |   | Host **Disabled**: Video Host Server Offline |
-| movdivx.com                | X |   | X |
-| movpod.(net\|in)           | X |   | X |
-| movshare.net               | X | X |   |
+| movdivx.com                | X |   | X |   |   |
+| movpod.(net\|in)           | X |   | X |   |   |
+| movshare.net               | X | X |   |   |   |
 | mp4upload.com              | X |   |   |   | X |
-| neodrive.co                | X |   | X |   |   |  |
+| neodrive.co                | X |   | X |   |   |
 | nosvideo.com               | X |   |   |   |   | host finished site maintenance, able to parse for now, may change... will see |
-| novamov.com                | X | X |   |
-| nowvideo.(sx\|eu\|li)      | X | X |   |
+| novamov.com                | X | X |   |   |   |
+| nowvideo.(sx\|eu\|li)      | X | X |   |   |   |
 | openload.co                | X |   |   |   |   | [Hot Link Issue](https://github.com/rg3/youtube-dl/issues/9706) |
 | picstream.tv               | X |   |   |   | X | host webm files |
 | powerwatch.pw              | X |   | X |   |   |
@@ -46,35 +47,36 @@
 | rapidvideo.ws              | X |   | X | X |   | Search Disabled: due to _adult_ content |
 | sharerepo.com              |   |   |   |   |   | Host **Disabled**: due to host server offline for most videos |
 | sharesix.com               | X |   |   |   |   | Many offline videos. Very _hit-or-miss_ |
-| stagevu.com                | X |   |   | X |
+| speedvid.net               | X |   |   |   | X |
+| stagevu.com                | X |   |   | X |   |
 | stream.moe                 | X |   |   |   |   |
-| streamin.to                | X |   | X |
-| streamplay.to              | X |   | X |
-| thevideo.me                | X |   |   | X |
+| streamin.to                | X |   | X |   |   |
+| streamplay.to              | X |   | X |   |   |
+| thevideo.me                | X |   |   | X |   |
 | thevideobee.to             |   |   | X |   |   | Host **Disabled**: due to `<urlopen error [Errno 1] _ssl.c:504: error:14077438:SSL routines:SSL23_GET_SERVER_HELLO:tlsv1 alert internal error>` 
 | tusfiles.net               | X |   | X |   |   |
-| up2stream.com              | X |   | X |
+| up2stream.com              | X |   | X |   |   |
 | uploadc.(ch\|com)          |   |   |   |   |   | Host **Disabled**: able to get video url, but Plex will not play them |
-| uploadx.org                | X |   |   |
+| uploadx.org                | X |   |   |   |   |
 | veehd.com                  | X |   |   | X |   | Host flash and divx, flash plays ok, divx no. Server under maintenance |
 | vid.ag                     |   |   | X |   |   | Host **Disabled**: due to _"Server Maintenance"_ |
 | videomega.tv               | X |   | X | X |   | Search **Disabled**: due to _adult_ content |
-| videonest.net              | X |   | X |
+| videonest.net              | X |   | X |   |   |
 | videoraj.to                | X | X |   | X |   | May add search later |
 | videoweed.es               | X | X |   |   |   | Search **Disabled**: due to _adult_ content |
-| (vidgg.to\|vid.gg)         | X | X |   |
+| (vidgg.to\|vid.gg)         | X | X |   |   |   |
 | vidplay.me                 | X |   | X |   |   |
 | vidspot.net                | X |   |   | X | X | Need to setup search still |
-| vidto.me                   | X |   | X |
-| vidtodo.com                | X |   | X |
+| vidto.me                   | X |   | X |   |   |
+| vidtodo.com                | X |   | X |   |   |
 | (beta.)vidup.me            | X |   | X | X |   | Search **Disabled**: due to _adult_ content |
 | vidwatch.me                | X |   |   | X |   | Need to add search |
-| vidzi.tv                   | X |   | X |
+| vidzi.tv                   | X |   | X |   |   |
 | vodlocker.com              | X |   | X | X | X | Enabled: but has small amount of _adult_ content, so may disable |
 | vshare.eu                  | X |   | X |   |   | Site no longer needs jspacker code... for now |
 | watchonline.to             | X |   |   |   | X* | Host *m3u8 (DS) and mp4 (not DS), currently channel gets m3u8, chromecast may have issues, so look into mp4 support later |
-| wholecloud.net             | X | X |   |
-| xvidstage.com              | X |   |   | X |
+| wholecloud.net             | X | X |   |   |   |
+| xvidstage.com              | X |   |   | X |   |
 | yourvideohost.com          | X |   | X |   |   |
 | zalaa.com                  |   |   |   |   |   | Host **Disabled**: able to get video url, but Plex will not play them |
 | zstream.to                 | X |   | X |   |   | host is quick to remove videos |
@@ -82,7 +84,7 @@
 #### Host Count
 | Total Host                 | Total Working |
 | -------------------------- | ------------- |
-| 67                         | 60            |
+| 69                         | 62            |
 
 List updated when issue occurs with host, issue resolved, or new host added.
 
