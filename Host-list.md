@@ -72,7 +72,7 @@
 | vidto.me                   | X |   | X |   |   |
 | vidtodo.com                | X |   | X |   |   |
 | (beta.)vidup.me            | X |   | X | X |   | Search **Disabled**: due to _adult_ content |
-| vidwatch.me                | X |   |   | X |   | Need to add search |
+| vidwatch.me                | X |   |   | X |   |  |
 | vidzi.tv                   | X |   | X |   |   |
 | vodlocker.com              | X |   | X | X | X | Enabled: but has small amount of _adult_ content, so may disable |
 | vshare.eu                  | X |   | X |   |   | Site no longer needs jspacker code... for now |
