@@ -19,7 +19,7 @@
 | bitvid.sx                  | X | X |   |   |   |
 | briskfile.com              | X |   |   |   |   | They don't like Kodi, so may break later |
 | cloudtime.to               | X | X |   |   |   |
-| cloudy.ec                  | X | X |   | X |   | May add search later |
+| cloudy.ec                  | X | X |   | X |   |  |
 | cloudzilla.to              | X |   | X |   |   |  |
 | daclips.(in\|com)          | X |   | X | X | X | Need to add search |
 | exashare.com               | X |   |   |   | X |
@@ -64,11 +64,11 @@
 | vidbull.com                | X |   | X |   |   |
 | videomega.tv               | X |   | X | X |   | Search **Disabled**: due to _adult_ content |
 | videonest.net              | X |   | X |   |   |
-| videoraj.to                | X | X |   | X |   | May add search later |
+| videoraj.to                | X | X |   | X |   |  |
 | videoweed.es               | X | X |   |   |   | Search **Disabled**: due to _adult_ content |
 | (vidgg.to\|vid.gg)         | X | X |   |   |   |
 | vidplay.me                 | X |   | X |   |   |
-| vidspot.net                | X |   |   | X | X | Need to setup search still |
+| vidspot.net                | X |   |   | X | X |  |
 | vidto.me                   | X |   | X |   |   |
 | vidtodo.com                | X |   | X |   |   |
 | (beta.)vidup.me            | X |   | X | X |   | Search **Disabled**: due to _adult_ content |
