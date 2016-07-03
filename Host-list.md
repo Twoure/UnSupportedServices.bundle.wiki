@@ -38,6 +38,7 @@
 | movshare.net               | X | X |   |   |   |
 | mp4upload.com              | X |   |   |   | X |
 | neodrive.co                | X |   | X |   |   |
+| noslocker.com              | X |   |   |   |   | MP4 URL's IP Hash is wrong, so using provided RTMP stream |
 | nosvideo.com               | X |   |   |   |   | host finished site maintenance, able to parse for now, may change... will see |
 | novamov.com                | X | X |   |   |   |
 | nowvideo.(sx\|eu\|li)      | X | X |   |   |   |
@@ -87,7 +88,7 @@
 #### Host Count
 | Total Host                 | Total Working |
 | -------------------------- | ------------- |
-| 72                         | 65            |
+| 73                         | 66            |
 
 List updated when issue occurs with host, issue resolved, or new host added.
 
