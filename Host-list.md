@@ -11,42 +11,39 @@
 ---
 | Host                       | ✔ | † | ‡ | S | DS | Notes |
 | -------------------------- | ------ | ----- | ----- | ------ | ----- | ----- |
-| ajihezo.info               | X |   |   |   | X |
 | allmyvideos.net            | X |   | X | X | X |
 | allvid.ch                  | X |   | X |   | X |
-| auroravid.to               | X | X |   |   |   |
+| auroravid.to \| novamov.com | X | X |   |   |   |
 | bestream.tv                | X |   |   |   |   |
-| bitvid.sx                  | X | X |   |   |   |
+| bdrip.ws                   | X |   |   |   |   | JWPlayer, RTMP Stream |
+| bitvid.sx \| videoweed.es | X | X |   |   |   | Search **Disabled**: due to _adult_ content |
 | briskfile.com              | X |   |   |   |   | They don't like Kodi, so may break later |
-| cloudtime.to               | X | X |   |   |   |
+| cloudtime.to \| divxstage.to | X | X |   |   |   |
 | cloudy.ec                  | X | X |   | X |   |  |
-| cloudzilla.to              | X |   | X |   |   |  |
 | daclips.(in\|com)          | X |   | X |   | X | Looks like has search, but site disabled it |
-| exashare.com               | X |   |   |   | X |
+| exashare.com \| ajihezo.info | X |   |   |   | X |
 | filehoot.com               | X |   | X |   |   |
 | filenuke.com               |   |   |   |   |   | _06/21/16_ HTTP 502 error |
 | flashx.tv                  | X |   | X |   |   | has a `5` sec `POST` wait time |
-| filestream.in              | X |   | X | X |   | Search **Disabled**: due to _adult_ content |
 | goodvideohost.com          | X |   | X |   |   |
 | gorillavid.(in\|com)       | X |   | X |   | X |
 | happystreams.net           | X |   | X | X | X | NOT creating search function due to _adult_ content |
+| hdwide.co                  | X |   |   |   |   | JWPlayer, RTMP Stream |
 | idowatch.net               | X |   |   |   |   |
 | letwatch.(us\|to)          | X |   |   |   |   |
 | mightyupload.com           |   |   |   |   |   | Host **Disabled**: Video Host Server Offline |
 | movdivx.com                | X |   | X |   |   |
 | movpod.(net\|in)           | X |   | X |   |   |
-| movshare.net               | X | X |   |   |   |
 | mp4upload.com              | X |   |   |   | X |
-| neodrive.co                | X |   | X |   |   |
+| neodrive.co \| cloudzilla.to | X |   | X |   |   |
 | noslocker.com              | X |   |   |   |   | MP4 URL's IP Hash is wrong, so using provided RTMP stream |
 | nosvideo.com               | X |   |   |   |   | MP4 URL's IP Hash is wrong, so using provided RTMP stream |
-| novamov.com                | X | X |   |   |   |
 | nowvideo.(sx\|eu\|li)      | X | X |   |   |   |
 | openload.co                | X |   |   |   |   | [Hot Link Issue](https://github.com/rg3/youtube-dl/issues/9706) |
 | picstream.tv               | X |   |   |   | X | host webm files |
 | powerwatch.pw              | X |   | X |   |   |
 | promptfile.com             | X |   |   |   |   | They don't like Kodi, so may break later |
-| rapidvideo.ws              | X |   | X | X |   | Search Disabled: due to _adult_ content |
+| rapidvideo.ws \| filestream.in | X |   | X | X |   | Search Disabled: due to _adult_ content |
 | sharerepo.com              |   |   |   |   |   | Host **Disabled**: due to host server offline for most videos |
 | sharesix.com               | X |   |   |   |   | Many offline videos. Very _hit-or-miss_ |
 | speedvid.net               | X |   |   |   | X |
@@ -64,12 +61,14 @@
 | veehd.com                  | X |   |   | X |   | Host flash and divx, flash plays ok, divx no. Server under maintenance |
 | vid.ag                     |   |   | X |   |   | Host **Disabled**: due to _"Server Maintenance"_ |
 | vidbull.com                | X |   | X |   |   |
+| videohub.ws                | X |   |   |   |   | JWPlayer, RTMP Stream |
 | videomega.tv               | X |   | X | X |   | Search **Disabled**: due to _adult_ content |
 | videonest.net              | X |   | X |   |   |
 | videoraj.to                | X | X |   | X |   |  |
-| videoweed.es               | X | X |   |   |   | Search **Disabled**: due to _adult_ content |
-| (vidgg.to\|vid.gg)         | X | X |   |   |   |
+| vidgg.to \| vid.gg         | X | X |   |   |   |
 | vidplay.me                 | X |   | X |   |   |
+| vidshark.ws                | X |   |   |   |   | JWPlayer, RTMP Stream |
+| vidspace.cc                | X |   |   |   |   | JWPlayer, RTMP Stream |
 | vidspot.net                | X |   |   | X | X |  |
 | vidto.me                   | X |   | X |   |   |
 | vidtodo.com                | X |   | X |   |   |
@@ -80,7 +79,7 @@
 | vshare.eu                  | X |   | X |   |   | Site no longer needs jspacker code... for now |
 | watchonline.to             | X |   |   |   | X* | Host *m3u8 (DS) and mp4 (not DS), currently channel gets m3u8, chromecast may have issues, so look into mp4 support later |
 | watchvideo.us              | X |   |   | X | X* | Host *m3u8 (DS) and mp4 (not DS). Search **Disabled**: due to _adult_ content |
-| wholecloud.net             | X | X |   |   |   |
+| wholecloud.net \| movshare.net | X | X |   |   |   |
 | xvidstage.com              | X |   |   | X |   |
 | yourvideohost.com          | X |   | X |   |   |
 | zalaa.com                  |   |   |   |   |   | Host **Disabled**: able to get video url, but Plex will not play them |
@@ -89,16 +88,6 @@
 #### Host Count
 | Total Host                 | Total Working |
 | -------------------------- | ------------- |
-| 74                         | 67            |
+| 73                         | 66            |
 
 List updated when issue occurs with host, issue resolved, or new host added.
-
----
-Equivalent domains:
-
-- novamov.com = auroravid.to
-- neodrive.co = cloudzilla.to
-- movshare.net = wholecloud.net
-- videoweed.es = bitvid.sx
-- ajihezo.info = exashare.com
-- filestream.in = rapidvideo.ws
