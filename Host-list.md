@@ -28,6 +28,7 @@
 | goodvideohost.com          | X |   | X |   |   |
 | gorillavid.(in\|com)       | X |   | X |   | X |
 | happystreams.net           | X |   | X | X | X | NOT creating search function due to _adult_ content |
+| hawkhd.me                  | X |   |   |   |   | JWPlayer, RTMP Stream |
 | hdwide.co                  | X |   |   |   |   | JWPlayer, RTMP Stream |
 | idowatch.net               | X |   |   |   |   |
 | letwatch.(us\|to)          | X |   |   |   |   |
@@ -36,6 +37,7 @@
 | movpod.(net\|in)           | X |   | X |   |   |
 | mp4upload.com              | X |   |   |   | X |
 | neodrive.co \| cloudzilla.to | X |   | X |   |   |
+| neovid.me                  | X |   |   |   |   | JWPlayer, RTMP Stream |
 | noslocker.com              | X |   |   |   |   | MP4 URL's IP Hash is wrong, so using provided RTMP stream |
 | nosvideo.com               | X |   |   |   |   | MP4 URL's IP Hash is wrong, so using provided RTMP stream |
 | nowvideo.(sx\|eu\|li)      | X | X |   |   |   |
@@ -90,6 +92,6 @@
 #### Host Count
 | Total Host                 | Total Working |
 | -------------------------- | ------------- |
-| 75                         | 68            |
+| 77                         | 70            |
 
 List updated when issue occurs with host, issue resolved, or new host added.
