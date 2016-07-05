@@ -21,12 +21,12 @@
 | cloudtime.to               | X | X |   |   |   |
 | cloudy.ec                  | X | X |   | X |   |  |
 | cloudzilla.to              | X |   | X |   |   |  |
-| daclips.(in\|com)          | X |   | X | X | X | Need to add search |
+| daclips.(in\|com)          | X |   | X |   | X | Looks like has search, but site disabled it |
 | exashare.com               | X |   |   |   | X |
 | filehoot.com               | X |   | X |   |   |
 | filenuke.com               |   |   |   |   |   | _06/21/16_ HTTP 502 error |
-| flashx.tv                  | X |   | X |   |   | has a 5 sec `POST` wait time |
-| filestream.in              | X |   | X | X |   | Search Disabled: due to _adult_ content |
+| flashx.tv                  | X |   | X |   |   | has a `5` sec `POST` wait time |
+| filestream.in              | X |   | X | X |   | Search **Disabled**: due to _adult_ content |
 | goodvideohost.com          | X |   | X |   |   |
 | gorillavid.(in\|com)       | X |   | X |   | X |
 | happystreams.net           | X |   | X | X | X | NOT creating search function due to _adult_ content |
@@ -39,7 +39,7 @@
 | mp4upload.com              | X |   |   |   | X |
 | neodrive.co                | X |   | X |   |   |
 | noslocker.com              | X |   |   |   |   | MP4 URL's IP Hash is wrong, so using provided RTMP stream |
-| nosvideo.com               | X |   |   |   |   | host finished site maintenance, able to parse for now, may change... will see |
+| nosvideo.com               | X |   |   |   |   | MP4 URL's IP Hash is wrong, so using provided RTMP stream |
 | novamov.com                | X | X |   |   |   |
 | nowvideo.(sx\|eu\|li)      | X | X |   |   |   |
 | openload.co                | X |   |   |   |   | [Hot Link Issue](https://github.com/rg3/youtube-dl/issues/9706) |
@@ -55,6 +55,7 @@
 | streamin.to                | X |   | X |   |   |
 | streamplay.to              | X |   | X |   |   |
 | thevideo.me                | X |   |   | X |   |
+| thevideos.tv               | X |   |   |   |   |
 | thevideobee.to             |   |   | X |   |   | Host **Disabled**: due to `<urlopen error [Errno 1] _ssl.c:504: error:14077438:SSL routines:SSL23_GET_SERVER_HELLO:tlsv1 alert internal error>` 
 | tusfiles.net               | X |   | X |   |   |
 | up2stream.com              | X |   | X |   |   |
@@ -88,7 +89,7 @@
 #### Host Count
 | Total Host                 | Total Working |
 | -------------------------- | ------------- |
-| 73                         | 66            |
+| 74                         | 67            |
 
 List updated when issue occurs with host, issue resolved, or new host added.
 
