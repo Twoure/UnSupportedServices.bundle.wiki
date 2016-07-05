@@ -48,6 +48,7 @@
 | sharesix.com               | X |   |   |   |   | Many offline videos. Very _hit-or-miss_ |
 | speedvid.net               | X |   |   |   | X |
 | stagevu.com                | X |   |   | X |   |
+| stormvid.co                | X |   |   |   |   | JWPlayer, RTMP Stream |
 | stream.moe                 | X |   |   |   |   |
 | streamin.to                | X |   | X |   |   |
 | streamplay.to              | X |   | X |   |   |
@@ -88,6 +89,6 @@
 #### Host Count
 | Total Host                 | Total Working |
 | -------------------------- | ------------- |
-| 73                         | 66            |
+| 74                         | 67            |
 
 List updated when issue occurs with host, issue resolved, or new host added.
