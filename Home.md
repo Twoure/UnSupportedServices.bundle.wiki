@@ -5,4 +5,9 @@ This is a plugin that creates a new system _Services_ channel in [Plex Media Ser
 
 I plan to make a few channels that will require this UnSupported Services channel.  Since PMS service code is delegated via alphanumeric listing, this will solve the issue created when making channels that require the same video host.
 
-Current [Host List](Host List).
+##### Navigation:
+- [Host List](Host List)
+- [Issues](Issues)
+
+===
+Beta Users refer to [USST Beta Testing](https://github.com/Twoure/UnSupportedServicesTools.bundle/wiki/Beta---Testing#welcome-beta-testers)
