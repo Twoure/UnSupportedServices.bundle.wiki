@@ -1,6 +1,6 @@
 ### Issues
 
-Refer to **Notes** within the [Host List](#Host-list) for further issues and details.
+Refer to **Notes** within the [Host List](Host-list) for further issues and details.
 
 ##### FileNuke _(not active code)_ / ShareSix _(active code)_
 - If the Video Thumb is black or looks like [this](http://i.imgur.com/GEKTJP3.png) then the video/thumb host domain is down
