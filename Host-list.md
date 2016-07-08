@@ -1,5 +1,7 @@
 #### Host list
 
+> Note: Current Host list is based off of [dev](https://github.com/Twoure/UnSupportedServices.bundle/tree/dev) branch because I use this as a guide during development
+
 ---
 ##### Key:
 - ✔ - Working
