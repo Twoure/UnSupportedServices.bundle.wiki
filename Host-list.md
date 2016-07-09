@@ -38,6 +38,7 @@
 | movdivx.com                | X |   | X |   |   |
 | movpod.(net\|in)           | X |   | X |   |   |
 | mp4upload.com              | X |   |   |   | X |
+| mystream.la                | X |   |   |   |   |
 | neodrive.co \| cloudzilla.to | X |   | X |   |   |
 | neovid.me                  | X |   |   |   |   | JWPlayer, RTMP Stream |
 | noslocker.com              | X |   |   |   |   | MP4 URL's IP Hash is wrong, so using provided RTMP stream |
@@ -96,6 +97,6 @@
 #### Host Count
 | Total Host                 | Total Working |
 | -------------------------- | ------------- |
-| 79                         | 72            |
+| 80                         | 73            |
 
 List updated when issue occurs with host, issue resolved, or new host added.
