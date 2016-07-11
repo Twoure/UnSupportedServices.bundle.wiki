@@ -27,6 +27,7 @@
 | exashare.com \| ajihezo.info | X |   |   |   | X |
 | filehoot.com               | X |   | X |   |   |
 | filenuke.com               |   |   |   |   |   | _06/21/16_ HTTP 502 error |
+| filerev.cc                 | X |   |   |   |   |
 | flashx.tv                  | X |   | X |   |   | has a `5` sec `POST` wait time |
 | goodvideohost.com          | X |   | X |   |   |
 | gorillavid.(in\|com)       | X |   | X |   | X |
@@ -103,6 +104,6 @@
 #### Host Count
 | Total Host                 | Total Working |
 | -------------------------- | ------------- |
-| 86                         | 79            |
+| 87                         | 80            |
 
 List updated when issue occurs with host, issue resolved, or new host added.
