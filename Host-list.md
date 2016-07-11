@@ -18,6 +18,7 @@
 | auroravid.to \| novamov.com | X | X |   |   |   |
 | bestream.tv                | X |   |   |   |   |
 | bdrip.ws                   | X |   |   |   |   | JWPlayer, RTMP Stream |
+| bdupload.info              | X |   |   |   |   |
 | bitvid.sx \| videoweed.es | X | X |   |   |   | Search **Disabled**: due to _adult_ content |
 | briskfile.com              | X |   |   |   |   | They don't like Kodi, so may break later |
 | cloudtime.to \| divxstage.to | X | X |   |   |   |
@@ -102,6 +103,6 @@
 #### Host Count
 | Total Host                 | Total Working |
 | -------------------------- | ------------- |
-| 85                         | 78            |
+| 86                         | 79            |
 
 List updated when issue occurs with host, issue resolved, or new host added.
