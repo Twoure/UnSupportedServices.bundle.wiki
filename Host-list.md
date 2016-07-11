@@ -29,6 +29,7 @@
 | filenuke.com               |   |   |   |   |   | _06/21/16_ HTTP 502 error |
 | filerev.cc                 | X |   |   |   |   |
 | filescdn.com               | X |   | X |   |   |
+| filesupload.org            | X |   |   |   |   |
 | flashx.tv                  | X |   | X |   |   | has a `5` sec `POST` wait time |
 | goodvideohost.com          | X |   | X |   |   |
 | gorillavid.(in\|com)       | X |   | X |   | X |
@@ -106,6 +107,6 @@
 #### Host Count
 | Total Host                 | Total Working |
 | -------------------------- | ------------- |
-| 89                         | 82            |
+| 90                         | 83            |
 
 List updated when issue occurs with host, issue resolved, or new host added.
