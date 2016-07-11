@@ -33,6 +33,7 @@
 | hawkhd.me                  | X |   |   |   |   | JWPlayer, RTMP Stream |
 | hdwide.co                  | X |   |   |   |   | JWPlayer, RTMP Stream |
 | idowatch.net               | X |   |   |   |   |
+| indishare.me               | X |   |   |   |   | `5` sec `POST` wait time |
 | letwatch.(us\|to)          | X |   |   |   |   |
 | mightyupload.com           |   |   |   |   |   | Host **Disabled**: Video Host Server Offline |
 | movdivx.com                | X |   | X |   |   |
@@ -101,6 +102,6 @@
 #### Host Count
 | Total Host                 | Total Working |
 | -------------------------- | ------------- |
-| 84                         | 77            |
+| 85                         | 78            |
 
 List updated when issue occurs with host, issue resolved, or new host added.
