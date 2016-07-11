@@ -51,7 +51,9 @@
 | rapidvideo.ws \| filestream.in | X |   | X | X |   | Search Disabled: due to _adult_ content |
 | sharerepo.com              |   |   |   |   |   | Host **Disabled**: due to host server offline for most videos |
 | sharesix.com               | X |   |   |   |   | Many offline videos. Very _hit-or-miss_ |
+| speedplay(1\|2).(site\|pw) \| speedplay3.pw \| speedplay.(us\|me)               | X |   |   |   |   |
 | speedvid.net               | X |   |   |   | X |
+| speedvideo.net             | X |   |   |   | X | Host `m3u8` and `mp4` direct streams/play |
 | stagevu.com                | X |   |   | X |   |
 | stormvid.co                | X |   |   |   |   | JWPlayer, RTMP Stream |
 | stream.moe                 | X |   |   |   |   |
@@ -90,6 +92,7 @@
 | watchvideo.us              | X |   |   | X | X* | Host *m3u8 (DS) and mp4 (not DS). Search **Disabled**: due to _adult_ content |
 | wholecloud.net \| movshare.net | X | X |   |   |   |
 | xvidstage.com              | X |   |   | X |   |
+| youlol1.pw \| youlol2.site \| youlol.(me\|pw)              | X |   |   |   |   |
 | yourvideohost.com          | X |   | X |   |   |
 | zalaa.com                  |   |   |   |   |   | Host **Disabled**: able to get video url, but Plex will not play them |
 | zstream.to                 | X |   | X |   |   | host is quick to remove videos |
@@ -97,6 +100,6 @@
 #### Host Count
 | Total Host                 | Total Working |
 | -------------------------- | ------------- |
-| 80                         | 73            |
+| 83                         | 76            |
 
 List updated when issue occurs with host, issue resolved, or new host added.
