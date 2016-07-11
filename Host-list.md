@@ -67,7 +67,7 @@
 | up2stream.com              | X |   | X |   |   |
 | uploadc.(ch\|com)          |   |   |   |   |   | Host **Disabled**: able to get video url, but Plex will not play them |
 | uploadx.org                | X |   |   |   |   |
-| userscloud.com             | X |   | X |   | X |
+| userscloud.com             | X |   | X |   |   |
 | veehd.com                  | X |   |   | X |   | Host flash and divx, flash plays ok, divx no. Server under maintenance |
 | vid.ag                     |   |   | X |   |   | Host **Disabled**: due to _"Server Maintenance"_ |
 | vidbull.com                | X |   | X |   |   |
