@@ -75,6 +75,7 @@
 | uploadx.org                | X |   |   |   |   |
 | uppit.com                  | X |   |   |   |   |
 | userscloud.com             | X |   | X |   |   |
+| usersfiles.com             | X |   | X |   |   |
 | veehd.com                  | X |   |   | X |   | Host flash and divx, flash plays ok, divx no. Server under maintenance |
 | vid.ag                     |   |   | X |   |   | Host **Disabled**: due to _"Server Maintenance"_ |
 | vidbull.com                | X |   | X |   |   |
@@ -108,6 +109,6 @@
 #### Host Count
 | Total Host                 | Total Working |
 | -------------------------- | ------------- |
-| 91                         | 84            |
+| 92                         | 85            |
 
 List updated when issue occurs with host, issue resolved, or new host added.
