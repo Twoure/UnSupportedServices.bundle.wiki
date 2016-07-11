@@ -73,6 +73,7 @@
 | uploadc.(ch\|com)          |   |   |   |   |   | Host **Disabled**: able to get video url, but Plex will not play them |
 | uploadkadeh.ir             | X |   | X |   |   |
 | uploadx.org                | X |   |   |   |   |
+| uppit.com                  | X |   |   |   |   |
 | userscloud.com             | X |   | X |   |   |
 | veehd.com                  | X |   |   | X |   | Host flash and divx, flash plays ok, divx no. Server under maintenance |
 | vid.ag                     |   |   | X |   |   | Host **Disabled**: due to _"Server Maintenance"_ |
@@ -107,6 +108,6 @@
 #### Host Count
 | Total Host                 | Total Working |
 | -------------------------- | ------------- |
-| 90                         | 83            |
+| 91                         | 84            |
 
 List updated when issue occurs with host, issue resolved, or new host added.
