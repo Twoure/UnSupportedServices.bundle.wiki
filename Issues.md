@@ -38,3 +38,8 @@ Refer to **Notes** within the [Host List](Host-list) for further issues and deta
 ##### ShareRepo _(not active code)_
 - Host server is extremely unreliable, will timeout Plex Clients
 - Most links are dead, site is old, CC 2014
+
+##### FlashX
+- Host server is too slow, causing timeout issues within Plex
+- Updated, needs some header values now
+- Overall, not a good source
