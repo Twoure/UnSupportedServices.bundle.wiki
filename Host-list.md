@@ -25,6 +25,7 @@
 | cloudy.ec                  | X | X |   | X |   |  |
 | daclips.(in\|com)          | X |   | X |   | X | Looks like has search, but site disabled it |
 | exashare.com \| ajihezo.info | X |   |   |   | X |
+| fastplay.(cc\|sx)          | X |   |   |   |   |
 | filehoot.com               | X |   | X |   |   |
 | filenuke.com               |   |   |   |   |   | _06/21/16_ HTTP 502 error |
 | filerev.cc                 | X |   |   |   |   |
@@ -109,6 +110,6 @@
 #### Host Count
 | Total Host                 | Total Working |
 | -------------------------- | ------------- |
-| 92                         | 85            |
+| 93                         | 86            |
 
 List updated when issue occurs with host, issue resolved, or new host added.
