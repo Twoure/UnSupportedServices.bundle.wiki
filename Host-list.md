@@ -89,7 +89,7 @@
 | vidplay.me                 | X |   | X |   |   |
 | vidshark.ws                | X |   |   |   |   | JWPlayer, RTMP Stream |
 | vidspace.cc                | X |   |   |   |   | JWPlayer, RTMP Stream |
-| vidspot.net                | X |   |   | X | X |  |
+| vidspot.net                | X |   |   | X |   |  |
 | vidto.me                   | X |   | X |   |   |
 | vidtodo.com                | X |   | X |   |   |
 | (beta.)vidup.me            | X |   | X | X |   | Search **Disabled**: due to _adult_ content |
