@@ -13,6 +13,7 @@
 ---
 | Host                       | ✔ | † | ‡ | S | DS | Notes |
 | -------------------------- | ------ | ----- | ----- | ------ | ----- | ----- |
+| aisfile.com                | X |   | X |   | X |
 | allmyvideos.net            | X |   | X | X | X |
 | allvid.ch                  | X |   | X |   | X |
 | auroravid.to \| novamov.com | X | X |   |   |   |
@@ -56,6 +57,7 @@
 | powerwatch.pw              | X |   | X |   |   |
 | promptfile.com             | X |   |   |   |   | They don't like Kodi, so may break later |
 | rapidvideo.ws \| filestream.in | X |   | X | X |   | Search Disabled: due to _adult_ content |
+| savefile.co                | X |   | X |   | X |
 | sendmyway.com              | X |   | X |   |   |
 | sendvid.com                | X |   |   |   | X |
 | shared.sx                  | X |   |   |   |   |
@@ -106,6 +108,7 @@
 | watchers.to                | X |   |   |   | X* | Host *m3u8 (DS) and mp4 (not DS), set to m3u8 currently |
 | watchonline.to             | X |   |   |   | X* | Host *m3u8 (DS) and mp4 (not DS), set to m3u8 currently |
 | watchvideo.us              | X |   |   | X | X* | Host *m3u8 (DS) and mp4 (not DS). Search **Disabled**: due to _adult_ content |
+| weebvid.moe                | X |   | X |   |   |
 | wholecloud.net \| movshare.net | X | X |   |   |   |
 | xvidstage.com              | X |   |   | X |   |
 | youlol1.pw \| youlol2.site \| youlol.(me\|pw)              | X |   |   |   |   |
@@ -116,6 +119,6 @@
 #### Host Count
 | Total Host                 | Total Working |
 | -------------------------- | ------------- |
-| 99                         | 92            |
+| 102                        | 95            |
 
 List updated when issue occurs with host, issue resolved, or new host added.
