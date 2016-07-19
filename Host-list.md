@@ -56,6 +56,7 @@
 | powerwatch.pw              | X |   | X |   |   |
 | promptfile.com             | X |   |   |   |   | They don't like Kodi, so may break later |
 | rapidvideo.ws \| filestream.in | X |   | X | X |   | Search Disabled: due to _adult_ content |
+| sendmyway.com              | X |   | X |   |   |
 | shared.sx                  | X |   |   |   |   |
 | sharerepo.com              |   |   |   |   |   | Host **Disabled**: due to host server offline for most videos |
 | sharesix.com               | X |   |   |   |   | Many offline videos. Very _hit-or-miss_ |
@@ -114,6 +115,6 @@
 #### Host Count
 | Total Host                 | Total Working |
 | -------------------------- | ------------- |
-| 97                         | 90            |
+| 98                         | 91            |
 
 List updated when issue occurs with host, issue resolved, or new host added.
