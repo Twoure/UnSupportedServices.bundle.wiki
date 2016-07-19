@@ -32,7 +32,7 @@
 | filescdn.com               | X |   | X |   |   |
 | filesupload.org            | X |   |   |   |   |
 | flashx.tv                  | X |   | X |   |   | has a `5` sec `POST` wait time |
-| gamovideo.com              | X |   |   |   |   |
+| gamovideo.com              | X |   |   |   |   | RTMP Stream |
 | goodvideohost.com          | X |   | X |   |   |
 | gorillavid.(in\|com)       | X |   | X |   | X |
 | happystreams.net           | X |   | X | X | X | NOT creating search function due to _adult_ content |
