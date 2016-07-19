@@ -76,6 +76,7 @@
 | up2stream.com              | X |   | X |   |   |
 | uploadc.(ch\|com)          |   |   |   |   |   | Host **Disabled**: able to get video url, but Plex will not play them |
 | uploadkadeh.ir             | X |   | X |   |   |
+| upload.af                  | X |   |   |   |   |
 | uploadx.org                | X |   |   |   |   |
 | uppit.com                  | X |   |   |   |   |
 | userscloud.com             | X |   | X |   |   |
@@ -113,6 +114,6 @@
 #### Host Count
 | Total Host                 | Total Working |
 | -------------------------- | ------------- |
-| 96                         | 89            |
+| 97                         | 90            |
 
 List updated when issue occurs with host, issue resolved, or new host added.
