@@ -65,6 +65,7 @@
 | stagevu.com                | X |   |   | X |   |
 | stormvid.co                | X |   |   |   |   | JWPlayer, RTMP Stream |
 | stream.moe                 | X |   |   |   |   |
+| streame.net                | X |   |   |   |   |
 | streamland.cc              | X |   |   |   |   | JWPlayer, RTMP Stream |
 | streamin.to                | X |   | X |   |   |
 | streamplay.to              | X |   | X |   |   |
@@ -112,6 +113,6 @@
 #### Host Count
 | Total Host                 | Total Working |
 | -------------------------- | ------------- |
-| 95                         | 88            |
+| 96                         | 89            |
 
 List updated when issue occurs with host, issue resolved, or new host added.
