@@ -32,6 +32,7 @@
 | filescdn.com               | X |   | X |   |   |
 | filesupload.org            | X |   |   |   |   |
 | flashx.tv                  | X |   | X |   |   | has a `5` sec `POST` wait time |
+| gamovideo.com              | X |   |   |   |   |
 | goodvideohost.com          | X |   | X |   |   |
 | gorillavid.(in\|com)       | X |   | X |   | X |
 | happystreams.net           | X |   | X | X | X | NOT creating search function due to _adult_ content |
@@ -55,6 +56,7 @@
 | powerwatch.pw              | X |   | X |   |   |
 | promptfile.com             | X |   |   |   |   | They don't like Kodi, so may break later |
 | rapidvideo.ws \| filestream.in | X |   | X | X |   | Search Disabled: due to _adult_ content |
+| shared.sx                  | X |   |   |   |   |
 | sharerepo.com              |   |   |   |   |   | Host **Disabled**: due to host server offline for most videos |
 | sharesix.com               | X |   |   |   |   | Many offline videos. Very _hit-or-miss_ |
 | speedplay(1\|2).(site\|pw) \| speedplay3.pw \| speedplay.(us\|me)               | X |   |   |   |   |
@@ -110,6 +112,6 @@
 #### Host Count
 | Total Host                 | Total Working |
 | -------------------------- | ------------- |
-| 93                         | 86            |
+| 95                         | 88            |
 
 List updated when issue occurs with host, issue resolved, or new host added.
