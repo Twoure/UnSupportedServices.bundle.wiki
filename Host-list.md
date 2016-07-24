@@ -113,7 +113,7 @@
 | weebvid.moe                | X |   | X |   |   |
 | wholecloud.net \| movshare.net | X | X |   |   |   |
 | xvidstage.com              | X |   |   | X |   |
-| youlol1.pw \| youlol2.site \| youlol.(me\|pw)              | X |   |   |   |   |
+| youlol1.pw \| youlol2.site \| youlol.(me\|pw) \| shitmovie.com              | X |   |   |   |   |
 | yourvideohost.com          | X |   | X |   |   |
 | zalaa.com                  |   |   |   |   |   | Host **Disabled**: able to get video url, but Plex will not play them |
 | zstream.to                 | X |   | X |   |   | host is quick to remove videos |
