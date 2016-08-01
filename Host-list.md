@@ -54,7 +54,7 @@
 | nosvideo.com               | X |   |   |   |   | MP4 URL's IP Hash is wrong, so using provided RTMP stream |
 | nowvideo.(sx\|eu\|li)      | X | X |   |   |   |
 | ok.ru                      | X |   |   |   |   |
-| openload.co                |   |   |   |   |   | [Hot Link Issue](https://github.com/rg3/youtube-dl/issues/9706), obfuscation changed |
+| openload.(co\|io) \| oload.(co\|io)                | X |   |   |   |   |  |
 | picstream.tv               | X |   |   |   | X | host webm files |
 | powerwatch.pw              | X |   | X |   |   |
 | promptfile.com             | X |   |   |   |   | They don't like Kodi, so may break later |
