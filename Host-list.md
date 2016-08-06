@@ -29,7 +29,7 @@
 | exashare.com \| ajihezo.info | X |   |   |   | X |
 | fastplay.(cc\|sx)          | X |   |   |   |   |
 | filehoot.com               | X |   | X |   |   |
-| filenuke.com               | X |   |   |   |   | can parse, but video server seems down |
+| filenuke.com               |   |   |   |   |   | can parse, but video servers down |
 | filerev.cc                 | X |   |   |   |   |
 | filescdn.com               | X |   | X |   |   |
 | filesupload.org            | X |   |   |   |   |
@@ -121,6 +121,6 @@
 #### Host Count
 | Total Host                 | Total Working |
 | -------------------------- | ------------- |
-| 104                        | 98            |
+| 104                        | 97            |
 
 List updated when issue occurs with host, issue resolved, or new host added.
