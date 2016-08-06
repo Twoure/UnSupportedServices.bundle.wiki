@@ -65,7 +65,7 @@
 | shared.sx                  | X |   |   |   |   |
 | sharerepo.com              |   |   |   |   |   | Host **Disabled**: due to host server offline for most videos |
 | sharesix.com               | X |   |   |   |   | Many offline videos. Very _hit-or-miss_ |
-| speedplay(1\|2).(site\|pw) \| speedplay3.pw \| speedplay.(us\|me)               | X |   |   |   |   |
+| speedplay(1\|2\|x).(site\|pw) \| speedplay3.pw \| speedplay.(us\|me)               | X |   |   |   |   |
 | speedvid.net               | X |   |   |   | X |
 | speedvideo.net             | X |   |   |   | X | Host `m3u8` and `mp4` direct streams/play |
 | stagevu.com                | X |   |   | X |   |
