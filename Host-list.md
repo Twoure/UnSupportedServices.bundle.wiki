@@ -56,6 +56,7 @@
 | nowvideo.(sx\|eu\|li)      | X | X |   |   |   |
 | ok.ru                      | X |   |   |   |   |
 | openload.(co\|io) \| oload.(co\|io)                | X |   |   |   |   |  |
+| playedto.me                | X |   |   |   |   |
 | picstream.tv               | X |   |   |   | X | host webm files |
 | powerwatch.pw              | X |   | X |   |   |
 | promptfile.com             | X |   |   |   |   | They don't like Kodi, so may break later |
@@ -122,6 +123,6 @@
 #### Host Count
 | Total Host                 | Total Working |
 | -------------------------- | ------------- |
-| 105                        | 98            |
+| 106                        | 99            |
 
 List updated when issue occurs with host, issue resolved, or new host added.
