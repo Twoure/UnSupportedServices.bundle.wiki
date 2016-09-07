@@ -26,6 +26,7 @@
 | cloudtime.to \| divxstage.to | X | X |   |   |   |
 | cloudy.ec                  | X | X |   | X |   |  |
 | daclips.(in\|com)          | X |   | X |   | X | Looks like has search, but site disabled it |
+| estream.to                 | X |   |   |   |   |
 | exashare.com \| ajihezo.info | X |   |   |   | X |
 | fastplay.(cc\|sx)          | X |   |   |   |   |
 | filehoot.com               | X |   | X |   |   |
@@ -75,7 +76,7 @@
 | streamland.cc              | X |   |   |   |   | JWPlayer, RTMP Stream |
 | streamin.to                | X |   | X |   |   |
 | streamplay.to              | X |   | X |   |   |
-| thevideo.me                | X |   |   | X |   |
+| thevideo.me                | X |   | X | X |   |
 | thevideos.tv               | X |   |   |   |   |
 | thevideobee.to             |   |   | X |   |   | Host **Disabled**: due to `<urlopen error [Errno 1] _ssl.c:504: error:14077438:SSL routines:SSL23_GET_SERVER_HELLO:tlsv1 alert internal error>` 
 | tusfiles.net               | X |   | X |   |   |
@@ -121,6 +122,6 @@
 #### Host Count
 | Total Host                 | Total Working |
 | -------------------------- | ------------- |
-| 104                        | 97            |
+| 105                        | 98            |
 
 List updated when issue occurs with host, issue resolved, or new host added.
