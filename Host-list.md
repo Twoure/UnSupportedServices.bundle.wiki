@@ -57,6 +57,7 @@
 | ok.ru                      | X |   |   |   |   |
 | openload.(co\|io) \| oload.(co\|io)                | X |   |   |   |   |  |
 | playedto.me                | X |   |   |   |   |
+| playu.me                   | X |   |   |   | X | **TODO:** create global search |
 | picstream.tv               | X |   |   |   | X | host webm files |
 | powerwatch.pw              | X |   | X |   |   |
 | promptfile.com             | X |   |   |   |   | They don't like Kodi, so may break later |
@@ -123,6 +124,6 @@
 #### Host Count
 | Total Host                 | Total Working |
 | -------------------------- | ------------- |
-| 106                        | 99            |
+| 107                        | 100           |
 
 List updated when issue occurs with host, issue resolved, or new host added.
