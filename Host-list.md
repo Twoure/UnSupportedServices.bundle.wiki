@@ -61,7 +61,7 @@
 | picstream.tv               | X |   |   |   | X | host webm files |
 | powerwatch.pw              | X |   | X |   |   |
 | promptfile.com             | X |   |   |   |   | They don't like Kodi, so may break later |
-| rapidvideo.ws \| filestream.in | X |   | X | X |   | Search Disabled: due to _adult_ content |
+| rapidvideo.ws \| filestream.in | X |   | X | X |   | Search **Disabled**: due to _adult_ content |
 | savefile.co                | X |   | X |   | X |
 | sendmyway.com              | X |   | X |   |   |
 | sendvid.com                | X |   |   |   | X |
@@ -111,9 +111,9 @@
 | vidzi.tv                   | X |   | X |   |   |
 | vodlocker.com              | X |   | X | X | X | Enabled: but has small amount of _adult_ content, so may disable |
 | vshare.eu                  | X |   | X |   |   | Site no longer needs jspacker code... for now |
-| watchers.to                | X |   |   |   | X* | Host *m3u8 (DS) and mp4 (not DS), set to m3u8 currently |
-| watchonline.to             | X |   |   |   | X* | Host *m3u8 (DS) and mp4 (not DS), set to m3u8 currently |
-| watchvideo.us              | X |   |   | X | X* | Host *m3u8 (DS) and mp4 (not DS). Search **Disabled**: due to _adult_ content |
+| watchers.to                | X |   |   |   | X\* | Host \*m3u8 (DS) and mp4 (not DS), set to m3u8 currently |
+| watchonline.to             | X |   |   |   | X\* | Host \*m3u8 (DS) and mp4 (not DS), set to m3u8 currently |
+| watchvideo.us              | X |   |   | X | X\* | Host \*m3u8 (DS) and mp4 (not DS). Search **Disabled**: due to _adult_ content |
 | weebvid.moe                | X |   | X |   |   |
 | wholecloud.net \| movshare.net | X | X |   |   |   |
 | xvidstage.com              | X |   |   | X |   |
