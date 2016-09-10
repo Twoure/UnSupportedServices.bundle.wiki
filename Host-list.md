@@ -30,7 +30,7 @@
 | exashare.com \| ajihezo.info | X |   |   |   | X |
 | fastplay.(cc\|sx)          | X |   |   |   |   |
 | filehoot.com               | X |   | X |   |   |
-| filenuke.com               |   |   |   |   |   | can parse, but video servers down |
+| filenuke.com               |   |   |   |   |   | Host Server offline. Code disabled for now. |
 | filerev.cc                 | X |   |   |   |   |
 | filescdn.com               | X |   | X |   |   |
 | filesupload.org            | X |   |   |   |   |
@@ -57,7 +57,7 @@
 | ok.ru                      | X |   |   |   |   |
 | openload.(co\|io) \| oload.(co\|io)                | X |   |   |   |   |  |
 | playedto.me                | X |   |   |   |   |
-| playu.me                   | X |   |   |   | X | **TODO:** create global search |
+| playu.me                   | X |   |   | X |   | **TODO:** create global search |
 | picstream.tv               | X |   |   |   | X | host webm files |
 | powerwatch.pw              | X |   | X |   |   |
 | promptfile.com             | X |   |   |   |   | They don't like Kodi, so may break later |
@@ -67,7 +67,7 @@
 | sendvid.com                | X |   |   |   | X |
 | shared.sx                  | X |   |   |   |   |
 | sharerepo.com              |   |   |   |   |   | Host **Disabled**: due to host server offline for most videos |
-| sharesix.com               | X |   |   |   |   | Many offline videos. Very _hit-or-miss_ |
+| sharesix.com               |   |   |   |   |   | Host Server offline. Code disabled for now. |
 | speedplay(1\|2\|x).(site\|pw) \| speedplay3.pw \| speedplay.(us\|me)               | X |   |   |   |   |
 | speedvid.net               | X |   |   |   | X |
 | speedvideo.net             | X |   |   |   | X | Host `m3u8` and `mp4` direct streams/play |
@@ -92,6 +92,7 @@
 | usersfiles.com             | X |   | X |   |   |
 | veehd.com                  | X |   |   | X |   | Host flash and divx, flash plays ok, divx no. Server under maintenance |
 | vid.ag                     |   |   | X |   |   | Host **Disabled**: due to _"Server Maintenance"_ |
+| vidabc.com                 | X |   | X |   |   | Host mp4 & smil |
 | vidbull.com                | X |   | X |   |   |
 | videohub.ws                | X |   |   |   |   | JWPlayer, RTMP Stream |
 | videomega.tv               | X |   | X | X |   | Search **Disabled**: due to _adult_ content |
@@ -124,6 +125,6 @@
 #### Host Count
 | Total Host                 | Total Working |
 | -------------------------- | ------------- |
-| 107                        | 100           |
+| 108                        | 100           |
 
 List updated when issue occurs with host, issue resolved, or new host added.
