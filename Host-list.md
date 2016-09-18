@@ -82,7 +82,7 @@
 | thevideos.tv               | X |   |   |   |   |
 | thevideobee.to             |   |   | X |   |   | Host **Disabled**: due to `<urlopen error [Errno 1] _ssl.c:504: error:14077438:SSL routines:SSL23_GET_SERVER_HELLO:tlsv1 alert internal error>` 
 | tusfiles.net               | X |   | X |   |   |
-| up2stream.com              | X |   | X |   |   |
+| up2stream.com              | X |   | X |   |   | Code should work, but host currently offline, will test later |
 | uploadc.(ch\|com)          |   |   |   |   |   | Host **Disabled**: able to get video url, but Plex will not play them |
 | uploadkadeh.ir             | X |   | X |   |   |
 | upload.af                  | X |   |   |   |   |
