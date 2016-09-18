@@ -49,7 +49,7 @@
 | movpod.(net\|in)           | X |   | X |   |   |
 | mp4upload.com              | X |   |   |   | X |
 | mystream.la                | X |   |   |   |   |
-| neodrive.co \| cloudzilla.to | X |   | X |   |   |
+| neodrive.co \| cloudzilla.to |   |   | X |   |   | ssl cert error from video host, **Disabled** for now |
 | neovid.me                  | X |   |   |   |   | JWPlayer, RTMP Stream |
 | noslocker.com              | X |   |   |   |   | MP4 URL's IP Hash is wrong, so using provided RTMP stream |
 | nosvideo.com               | X |   |   |   |   | MP4 URL's IP Hash is wrong, so using provided RTMP stream |
@@ -125,6 +125,6 @@
 #### Host Count
 | Total Host                 | Total Working |
 | -------------------------- | ------------- |
-| 108                        | 100           |
+| 108                        | 99            |
 
 List updated when issue occurs with host, issue resolved, or new host added.
