@@ -62,7 +62,7 @@
 | powerwatch.pw              | X |   | X |   |   |
 | promptfile.com             | X |   |   |   |   | They don't like Kodi, so may break later |
 | rapidvideo.ws \| filestream.in | X |   | X | X |   | Search **Disabled**: due to _adult_ content |
-| savefile.co                | X |   | X |   | X |
+| savefile.co                | X |   | X |   | X | Very _slow_ host, not good for streaming |
 | sendmyway.com              | X |   | X |   |   |
 | sendvid.com                | X |   |   |   | X |
 | shared.sx                  | X |   |   |   |   |
