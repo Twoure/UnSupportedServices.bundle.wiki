@@ -1,6 +1,6 @@
 #### Hosts list
 
-> Note: Current Hosts list is based off of [dev](https://github.com/Twoure/UnSupportedServices.bundle/tree/dev) branch because I use this as a guide during development
+> Note: Current Hosts list is based on [dev](https://github.com/Twoure/UnSupportedServices.bundle/tree/dev) branch because I use this as a guide during development
 
 ---
 ##### Key:
@@ -16,6 +16,7 @@
 | aisfile.com                | X |   | X |   | X |
 | allmyvideos.net            | X |   | X | X | X |
 | allvid.ch                  | X |   | X |   | X |
+| animebam.net               | X |   |   |   |   | video page host sub/dub so code is for _embed_ links |
 | auengine.com               | X |   |   |   |   |
 | auroravid.to \| novamov.com | X | X |   |   |   |
 | bestream.tv                | X |   |   |   |   |
@@ -125,6 +126,6 @@
 #### Host Count
 | Total Host                 | Total Working |
 | -------------------------- | ------------- |
-| 108                        | 99            |
+| 109                        | 100           |
 
-List updated when issue occurs with host, issue resolved, or new host added.
+List updates when an issue occurs with a host, an issue is resolved, or when a new host is added.
