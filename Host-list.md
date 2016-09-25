@@ -93,6 +93,7 @@
 | usersfiles.com             | X |   | X |   |   |
 | veehd.com                  | X |   |   | X |   | Host flash and divx, flash plays ok, divx no. Server under maintenance |
 | vid.ag                     |   |   | X |   |   | Host **Disabled**: due to _"Server Maintenance"_ |
+| vid.me                     | X |   |   | X | X | **TODO:** add serach support |
 | vidabc.com                 | X |   | X |   |   | Host mp4 & smil |
 | vidbull.com                | X |   | X |   |   |
 | videohub.ws                | X |   |   |   |   | JWPlayer, RTMP Stream |
@@ -126,6 +127,6 @@
 #### Host Count
 | Total Host                 | Total Working |
 | -------------------------- | ------------- |
-| 109                        | 100           |
+| 110                        | 101           |
 
 List updates when an issue occurs with a host, an issue is resolved, or when a new host is added.
