@@ -62,6 +62,7 @@
 | picstream.tv               | X |   |   |   | X | host webm files |
 | powerwatch.pw              | X |   | X |   |   |
 | promptfile.com             | X |   |   |   |   | They don't like Kodi, so may break later |
+| putvid.com                 | X |   | X | X | X | Not sure of search content so not making for now |
 | rapidvideo.ws \| filestream.in | X |   | X | X |   | Search **Disabled**: due to _adult_ content |
 | savefile.co                | X |   | X |   | X | Very _slow_ host, not good for streaming |
 | sendmyway.com              | X |   | X |   |   |
@@ -127,6 +128,6 @@
 #### Host Count
 | Total Host                 | Total Working |
 | -------------------------- | ------------- |
-| 110                        | 101           |
+| 111                        | 102           |
 
 List updates when an issue occurs with a host, an issue is resolved, or when a new host is added.
