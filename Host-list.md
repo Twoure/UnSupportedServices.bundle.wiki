@@ -44,7 +44,7 @@
 | hdwide.co                  | X |   |   |   |   | JWPlayer, RTMP Stream |
 | idowatch.net               | X |   |   |   |   |
 | indishare.me               | X |   |   |   |   | `5` sec `POST` wait time |
-| letwatch.(us\|to)          | X |   |   |   |   |
+| letwatch.(us\|to) \| vidshare.us          | X |   |   |   |   |
 | mightyupload.com           |   |   |   |   |   | Host **Disabled**: Video Host Server Offline |
 | movdivx.com                | X |   | X |   |   |
 | movpod.(net\|in)           | X |   | X |   |   |
@@ -104,6 +104,7 @@
 | videowood.tv               | X |   | X |   |   | Also uses `aadecoder` with `eval` code |
 | vidgg.to \| vid.gg         | X | X |   |   |   |
 | vidplay.me                 | X |   | X |   |   |
+| vidshare.tv                | X |   |   |   |   |
 | vidshark.ws                | X |   |   |   |   | JWPlayer, RTMP Stream |
 | vidspace.cc                | X |   |   |   |   | JWPlayer, RTMP Stream |
 | vidspot.net                | X |   |   | X |   |  |
@@ -128,6 +129,6 @@
 #### Host Count
 | Total Host                 | Total Working |
 | -------------------------- | ------------- |
-| 111                        | 102           |
+| 112                        | 103           |
 
 List updates when an issue occurs with a host, an issue is resolved, or when a new host is added.
