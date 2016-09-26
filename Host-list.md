@@ -60,7 +60,7 @@
 | playedto.me                | X |   |   |   |   |
 | playu.me                   | X |   |   | X |   | **TODO:** create global search |
 | picstream.tv               | X |   |   |   | X | host webm files |
-| powerwatch.pw              | X |   | X |   |   |
+| powerwatch.pw              |   |   | X |   |   | Host too slow for Plex Streaming |
 | promptfile.com             | X |   |   |   |   | They don't like Kodi, so may break later |
 | putvid.com                 | X |   | X | X | X | Not sure of search content so not making for now |
 | rapidvideo.ws \| filestream.in | X |   | X | X |   | Search **Disabled**: due to _adult_ content |
@@ -76,7 +76,7 @@
 | stagevu.com                | X |   |   | X |   |
 | stormvid.co                | X |   |   |   |   | JWPlayer, RTMP Stream |
 | stream.moe                 | X |   |   |   |   |
-| streame.net                | X |   |   |   |   |
+| streame.net                |   |   |   |   |   | Host too slow for Plex streaming |
 | streamland.cc              | X |   |   |   |   | JWPlayer, RTMP Stream |
 | streamin.to                | X |   | X |   |   |
 | streamplay.to              | X |   | X |   |   |
@@ -129,6 +129,6 @@
 #### Host Count
 | Total Host                 | Total Working |
 | -------------------------- | ------------- |
-| 112                        | 103           |
+| 112                        | 101           |
 
 List updates when an issue occurs with a host, an issue is resolved, or when a new host is added.
