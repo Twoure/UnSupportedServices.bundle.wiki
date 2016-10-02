@@ -28,7 +28,7 @@
 | cloudy.ec                  | X | X |   | X |   |  |
 | daclips.(in\|com)          | X |   | X |   | X | Looks like has search, but site disabled it |
 | estream.to                 | X |   |   |   |   |
-| exashare.com \| ajihezo.info | X |   |   |   | X |
+| exashare.com \| ajihezo.info \| oepqu4xd.xyz \| s147gs.xyz | X |   |   |   | X |
 | fastplay.(cc\|sx)          | X |   |   |   |   |
 | filehoot.com               | X |   | X |   |   |
 | filenuke.com               |   |   |   |   |   | Host Server offline. Code disabled for now. |
