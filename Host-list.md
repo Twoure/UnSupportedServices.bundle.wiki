@@ -31,7 +31,7 @@
 | exashare.com \| ajihezo.info \| oepqu4xd.xyz \| s147gs.xyz | X |   |   |   | X |
 | fastplay.(cc\|sx)          | X |   |   |   |   |
 | filehoot.com               | X |   | X |   |   |
-| filenuke.com               |   |   |   |   |   | Host Server offline. Code disabled for now. |
+| filenuke.com \| sharerepo.com \| sharesix.com \| sharex.share |   |   |   |   |   | Host **Removed**: Video Host Server Missing. All redirect to sharex.share. |
 | filerev.cc                 | X |   |   |   |   |
 | filescdn.com               | X |   | X |   |   |
 | filesupload.org            | X |   |   |   |   |
@@ -45,12 +45,12 @@
 | idowatch.net               | X |   |   |   |   |
 | indishare.me               | X |   |   |   |   | `5` sec `POST` wait time |
 | letwatch.(us\|to) \| vidshare.us          | X |   |   |   |   |
-| mightyupload.com           |   |   |   |   |   | Host **Disabled**: Video Host Server Offline |
+| mightyupload.com           |   |   |   |   |   | Host **Removed**: Video Host Server Offline |
 | movdivx.com                | X |   | X |   |   |
 | movpod.(net\|in)           | X |   | X |   |   |
 | mp4upload.com              | X |   |   |   | X |
 | mystream.la                | X |   |   |   |   |
-| neodrive.co \| cloudzilla.to |   |   | X |   |   | Host **Disabled**: due to `SSLError: [Errno bad handshake] [('SSL routines', 'SSL3_GET_SERVER_CERTIFICATE', 'certificate verify failed')]` |
+| neodrive.co \| cloudzilla.to |   |   | X |   |   | Hosts **Removed**: due to `SSLError: [Errno bad handshake] [('SSL routines', 'SSL3_GET_SERVER_CERTIFICATE', 'certificate verify failed')]` |
 | neovid.me                  | X |   |   |   |   | JWPlayer, RTMP Stream |
 | noslocker.com              | X |   |   |   |   | MP4 URL's IP Hash is wrong, so using provided RTMP stream |
 | nosvideo.com               | X |   |   |   |   | MP4 URL's IP Hash is wrong, so using provided RTMP stream |
@@ -60,7 +60,7 @@
 | playedto.me                | X |   |   |   |   |
 | playu.me                   | X |   |   | X |   | **TODO:** create global search |
 | picstream.tv               | X |   |   |   | X | host webm files |
-| powerwatch.pw              |   |   | X |   |   | Host to slow for Plex Streaming |
+| powerwatch.pw              |   |   | X |   |   | Host **Removed**: to slow for Plex Streaming |
 | promptfile.com             | X |   |   |   |   | They don't like Kodi, so may break later |
 | putvid.com                 | X |   | X | X | X | Not sure of search content so not making for now |
 | rapidvideo.ws \| filestream.in | X |   | X | X |   | Search **Disabled**: due to _adult_ content |
@@ -68,15 +68,13 @@
 | sendmyway.com              | X |   | X |   |   |
 | sendvid.com                | X |   |   |   | X |
 | shared.sx                  | X |   |   |   |   |
-| sharerepo.com              |   |   |   |   |   | Host **Disabled**: due to host server offline for most videos |
-| sharesix.com               |   |   |   |   |   | Host Server offline. Code disabled for now. |
 | speedplay(1\|2\|x).(site\|pw) \| speedplay3.pw \| speedplay.(us\|me)               | X |   |   |   |   |
 | speedvid.net               | X |   |   |   | X |
 | speedvideo.net             | X |   |   |   | X | Host `m3u8` and `mp4` direct streams/play |
 | stagevu.com                | X |   |   | X |   |
 | stormvid.co                | X |   |   |   |   | JWPlayer, RTMP Stream |
 | stream.moe                 | X |   |   |   |   |
-| streame.net                |   |   |   |   |   | Host to slow for Plex Streaming |
+| streame.net                |   |   |   |   |   | Host **Removed**: to slow for Plex Streaming |
 | streamland.cc              | X |   |   |   |   | JWPlayer, RTMP Stream |
 | streamin.to                | X |   | X |   |   |
 | streamplay.to              | X |   | X |   |   |
@@ -85,7 +83,7 @@
 | thevideobee.to             |   |   | X |   |   | Host **Disabled**: due to `<urlopen error [Errno 1] _ssl.c:504: error:14077438:SSL routines:SSL23_GET_SERVER_HELLO:tlsv1 alert internal error>` 
 | tusfiles.net               | X |   | X |   |   |
 | up2stream.com              | X |   | X |   |   | Code should work, but host currently offline, will test later |
-| uploadc.(ch\|com)          |   |   |   |   |   | Host **Disabled**: able to get video url, but Plex will not play them |
+| uploadc.(ch\|com)          |   |   |   |   |   | Host **Removed**: able to get video url, but Plex will not play them |
 | uploadkadeh.ir             | X |   | X |   |   |
 | upload.af                  | X |   |   |   |   |
 | uploadx.org                | X |   |   |   |   |
@@ -93,7 +91,7 @@
 | userscloud.com             | X |   | X |   |   |
 | usersfiles.com             | X |   | X |   |   |
 | veehd.com                  | X |   |   | X |   | Host flash and divx, flash plays ok, divx no. Server under maintenance |
-| vid.ag                     |   |   | X |   |   | Host **Disabled**: due to _"Server Maintenance"_ |
+| vid.ag                     |   |   | X |   |   | Host **Removed**: due to _"Server Maintenance"_ |
 | vid.me                     | X |   |   | X | X | **TODO:** add serach support |
 | vidabc.com                 | X |   | X |   |   | Host mp4 & smil |
 | vidbull.com                | X |   | X |   |   |
@@ -123,12 +121,12 @@
 | xvidstage.com              | X |   |   | X |   |
 | youlol1.pw \| youlol2.site \| youlol.(me\|pw) \| shitmovie.com              | X |   |   |   |   |
 | yourvideohost.com          | X |   | X |   |   |
-| zalaa.com                  |   |   |   |   |   | Host **Disabled**: able to get video url, but Plex will not play them |
+| zalaa.com                  |   |   |   |   |   | Host **Removed**: able to get video url, but Plex will not play them |
 | zstream.to                 | X |   | X |   |   | host is quick to remove videos |
 
 #### Host Count
 | Total Host                 | Total Working |
 | -------------------------- | ------------- |
-| 112                        | 101           |
+| 110                        | 101           |
 
 List updates when an issue occurs with a host, an issue is resolved, or when a new host is added.
