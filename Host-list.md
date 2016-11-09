@@ -19,7 +19,6 @@
 | animebam.net               | X |   |   |   |   | video page host sub/dub so code is for _embed_ links |
 | auengine.com               | X |   |   |   |   |
 | auroravid.to \| novamov.com | X | X |   |   |   |
-| bestream.tv                | X |   |   |   |   |
 | bdrip.ws                   | X |   |   |   |   | JWPlayer, RTMP Stream |
 | bdupload.info              | X |   |   |   |   |
 | bitvid.sx \| videoweed.es | X | X |   |   |   | Search **Disabled**: due to _adult_ content |
@@ -59,9 +58,9 @@
 | openload.(co\|io) \| oload.(co\|io)                | X |   |   |   |   |  |
 | playedto.me                | X |   |   |   |   |
 | playu.me                   | X |   |   | X |   | **TODO:** create global search |
-| picstream.tv               | X |   |   |   | X | host webm files |
 | powerwatch.pw              |   |   | X |   |   | Host **Removed**: to slow for Plex Streaming |
 | promptfile.com             | X |   |   |   |   | They don't like Kodi, so may break later |
+| putlocker.center \| bestream.tv \| fileshow.tv \| picstream.tv \| streaming.watch \| touchfile.tv \| webmfile.tv | X |   |   |   |   | All request redirect to PutLocker.center |
 | putvid.com                 | X |   | X | X | X | Not sure of search content so not making for now |
 | rapidvideo.ws \| filestream.in | X |   | X | X |   | Search **Disabled**: due to _adult_ content |
 | savefile.co                | X |   | X |   | X | Very _slow_ host, not good for streaming |
@@ -127,6 +126,6 @@
 #### Host Count
 | Total Host                 | Total Working |
 | -------------------------- | ------------- |
-| 110                        | 101           |
+| 109                        | 102           |
 
 List updates when an issue occurs with a host, an issue is resolved, or when a new host is added.
