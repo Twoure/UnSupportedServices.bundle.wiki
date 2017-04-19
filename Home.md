@@ -9,5 +9,5 @@ I plan to make a few channels that will require this UnSupported Services channe
 - [Host List](Host List)
 - [Issues](Issues)
 
-===
+---
 Beta Users refer to [USST Beta Testing](https://github.com/Twoure/UnSupportedServicesTools.bundle/wiki/Beta---Testing#welcome-beta-testers)
